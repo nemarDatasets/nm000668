@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)",
+  "description": "Combined optically pumped magnetometer MEG (OPM-MEG) and functional near-infrared spectroscopy (fNIRS) recordings acquired to non-invasively evaluate task-evoked neurovascular coupling in the human brain during voluntary motor tasks (ball and finger tasks). The release contains 20 SNIRF recordings from 5 participants, with task and rest events, converted to BIDS-NIRS from the original Mendeley Data deposit.",
+  "methods_description": "Neural activity was measured with OPM-based magnetoencephalography and hemodynamic responses with fNIRS at 750 and 850 nm during voluntary motor tasks (ball, finger). The fNIRS recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling, with optode positions retained from the source files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Tappayuthpijarn, Pichaya": {
       "orcid": "0009-0001-4331-8997",
@@ -73,46 +78,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.17632/h52s5bvb43",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000668",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000668",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1016/j.neuroimage.2025.121644",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    }
-  ],
-  "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "716 MB (21 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "This dataset supports non-invasive evaluation of neurovascular coupling in the human brain during voluntary motor tasks. It combines optically pumped magnetometer MEG (OPM-MEG) for neural activity with functional near-infrared spectroscopy (fNIRS) for hemodynamic responses. This is a private NEMAR copy of the public Mendeley Data release (doi:10.17632/h52s5bvb43), not intended as a separate publication; users should obtain and cite the original release. This copy contains only the fNIRS data: SNIRF recordings from 5 participants across finger and ball tasks, converted to BIDS-NIRS. The OPM-MEG (FIF) and other source files are not included in this copy and remain available from the source repository.",
-  "methods_description": "fNIRS was recorded at wavelengths of 750 and 850 nm with a wearable/custom device, alongside OPM-MEG, during voluntary motor tasks (finger and ball) with task and rest conditions. Twenty SNIRF recordings from 5 subjects were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -137,5 +102,47 @@
       "term": "motor task"
     }
   ],
-  "source_hash": "0be834967a6258f7a8ba14c4baf297c8df79b3cacbfdb3f8dbdfb828bc11d4a6"
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/h52s5bvb43",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121644",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "4.68 GB (150 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".gz",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "e5638fe1e8af679e3db451af2595af0dadfca1b3c95eb9b881bb97c7303e9c28"
 }
