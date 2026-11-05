@@ -1,0 +1,141 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Tappayuthpijarn, Pichaya": {
+      "orcid": "0009-0001-4331-8997",
+      "affiliations": [
+        {
+          "name": "Physikalisch-Technische Bundesanstalt",
+          "identifier": "https://ror.org/05r3f7h03",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Wojtkiewicz, Stanislaw": {
+      "orcid": "0000-0002-5556-4730",
+      "affiliations": [
+        {
+          "name": "Polska Akademia Nauk Instytut Biocybernetyki i Inzynierii Biomedycznej",
+          "identifier": "https://ror.org/05f8zcs55",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sawosz, Piotr": {
+      "orcid": "0000-0002-0697-3036",
+      "affiliations": [
+        {
+          "name": "Polska Akademia Nauk Instytut Biocybernetyki i Inzynierii Biomedycznej",
+          "identifier": "https://ror.org/05f8zcs55",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Jazbinšek, Vojko": {
+      "orcid": "0000-0002-8592-6253",
+      "affiliations": [
+        {
+          "name": "Instituta za matematiko fiziko in mehaniko",
+          "identifier": "https://ror.org/01eb3qa50",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Liebert, Adam": {
+      "orcid": "0000-0003-1643-7568",
+      "affiliations": [
+        {
+          "name": "Polska Akademia Nauk Instytut Biocybernetyki i Inzynierii Biomedycznej",
+          "identifier": "https://ror.org/05f8zcs55",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sander, Tilmann": {
+      "orcid": "0000-0003-2984-5579",
+      "affiliations": [
+        {
+          "name": "Physikalisch-Technische Bundesanstalt",
+          "identifier": "https://ror.org/05r3f7h03",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Marhl, Urban": {
+      "orcid": "0000-0003-1562-8434",
+      "affiliations": [
+        {
+          "name": "Instituta za matematiko fiziko in mehaniko",
+          "identifier": "https://ror.org/01eb3qa50",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/h52s5bvb43",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121644",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "716 MB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset supports non-invasive evaluation of neurovascular coupling in the human brain during voluntary motor tasks. It combines optically pumped magnetometer MEG (OPM-MEG) for neural activity with functional near-infrared spectroscopy (fNIRS) for hemodynamic responses. This is a private NEMAR copy of the public Mendeley Data release (doi:10.17632/h52s5bvb43), not intended as a separate publication; users should obtain and cite the original release. This copy contains only the fNIRS data: SNIRF recordings from 5 participants across finger and ball tasks, converted to BIDS-NIRS. The OPM-MEG (FIF) and other source files are not included in this copy and remain available from the source repository.",
+  "methods_description": "fNIRS was recorded at wavelengths of 750 and 850 nm with a wearable/custom device, alongside OPM-MEG, during voluntary motor tasks (finger and ball) with task and rest conditions. Twenty SNIRF recordings from 5 subjects were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "neurovascular coupling"
+    },
+    {
+      "term": "motor task"
+    }
+  ],
+  "source_hash": "0be834967a6258f7a8ba14c4baf297c8df79b3cacbfdb3f8dbdfb828bc11d4a6"
+}
