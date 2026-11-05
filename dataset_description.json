@@ -1,0 +1,34 @@
+{
+  "Name": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Tappayuthpijarn, Pichaya",
+    "Wojtkiewicz, Stanislaw",
+    "Sawosz, Piotr",
+    "Jazbinšek, Vojko",
+    "Liebert, Adam",
+    "Sander, Tilmann",
+    "Marhl, Urban"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/h52s5bvb43",
+    "https://data.mendeley.com/datasets/h52s5bvb43"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "4efc8a880f",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/h52s5bvb43",
+      "URL": "https://data.mendeley.com/datasets/h52s5bvb43"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

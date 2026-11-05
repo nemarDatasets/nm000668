@@ -1,0 +1,57 @@
+# Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset was acquired to non-invasively evaluate neurovascular coupling (NVC) in the human brain during voluntary motor tasks. Neural activity was measured with magnetoencephalography (MEG) using optically pumped magnetometers (OPM), and hemodynamic responses were measured using functional [...]
+
+## Source
+
+- Repository: mendeley (mendeley:h52s5bvb43)
+- Dataset DOI: https://doi.org/10.17632/h52s5bvb43
+- URL: https://data.mendeley.com/datasets/h52s5bvb43
+- Creators (repository metadata): Tappayuthpijarn, Pichaya; Wojtkiewicz, Stanislaw; Sawosz, Piotr; Jazbinšek, Vojko; Liebert, Adam; Sander, Tilmann; Marhl, Urban
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Candidate paper (census link probable, not confirmed): doi:10.1016/j.neuroimage.2025.121644 (Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging)
+
+## Contents of this copy
+
+- Recordings converted: 20 of 20 selected (snirf files in the release); subjects: 5; total duration: 10.618 h.
+- fNIRS recording files found by the census, by format: {'snirf': 20}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'fif': 20, 'nii.gz': 5, '': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): ball, finger.
+- Device (census): Wearable/custom.
+- Wavelengths (census, nm): 750; 850.
+- Signal type: channels.tsv type/units/status of 20 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 5 converted subjects. Columns age, sex, hand, weight, height come from the source participants.tsv or the recording file headers (5 subjects).
+- Census value, age range: 28.0-63.0 years (source: BIDS participants.tsv).
+- Census value, sex split: 1 F / 4 M (source: BIDS participants.tsv).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 20 of 20 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 1133 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 20 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Condition labels found by the census: task; rest.
+
+## Known gaps
+
+- no associated paper identified.
+
