@@ -1,0 +1,72 @@
+{
+ "id": "mendeley_h52s5bvb43",
+ "qc_version": "qc-1",
+ "n_recordings": 20,
+ "n_read": 20,
+ "channels_per_recording": {
+  "162": 20
+ },
+ "n_subjects": 5,
+ "recordings_per_subject": {
+  "2": 2,
+  "4": 1,
+  "6": 2
+ },
+ "channels_per_subject_max": {
+  "162": 5
+ },
+ "sources_used": {
+  "15": 20
+ },
+ "detectors_used": {
+  "9": 20
+ },
+ "sd_pairs": {
+  "81": 20
+ },
+ "wavelengths": {
+  "750,850": 20
+ },
+ "channel_types_total": {
+  "raw": 3240
+ },
+ "channel_type_sets": {
+  "raw:162": 20
+ },
+ "short_pairs": {
+  "29": 8,
+  "15": 4,
+  "24": 6,
+  "22": 2
+ },
+ "short_how": {
+  "3D distance < 15 mm": 20
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [
+  {
+   "subject": "04",
+   "z_sci": -1.68,
+   "z_cardiac": -5.61
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 3240,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.832873,
+  "cardiac_frac_median_of_recordings": 0.204614,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "id": "mendeley_h52s5bvb43",
+ "n_files": 20,
+ "checked": 20,
+ "files": [
+  {
+   "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 30146,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.5740366876125336
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350584,
+   "n_times": 29959,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.506751537322998
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-02/nirs/sub-01_ses-02_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29899,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.5892279148101807
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-02/nirs/sub-01_ses-02_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 30435,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.3578026294708252
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-03/nirs/sub-01_ses-03_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29236,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 3.7020803689956665
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-03/nirs/sub-01_ses-03_task-finger_run-1_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 27601,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 42,
+   "annotations": 42,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 3.2219737768173218
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-01/nirs/sub-02_ses-01_task-ball_run-1_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 27544,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 42,
+   "annotations": 42,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.3007134795188904
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-01/nirs/sub-02_ses-01_task-finger_run-1_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 28728,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 43,
+   "annotations": 43,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.5068724751472473
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-02/nirs/sub-02_ses-02_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350584,
+   "n_times": 29796,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.5809508264064789
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-02/nirs/sub-02_ses-02_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350588,
+   "n_times": 30601,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 43,
+   "annotations": 43,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.5588775873184204
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-01/nirs/sub-03_ses-01_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29749,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 2.5255117416381836
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-01/nirs/sub-03_ses-01_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 30460,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 91,
+   "annotations": 91,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 2.403759002685547
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-02/nirs/sub-03_ses-02_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 19436,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 28,
+   "annotations": 28,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 3.47259521484375
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-02/nirs/sub-03_ses-02_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 19776,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 3.3883599042892456
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-03/nirs/sub-03_ses-03_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29360,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 15.269002437591553
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-03/nirs/sub-03_ses-03_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 30091,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 12.964221477508545
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-01/nirs/sub-04_ses-01_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29484,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2938329875469208
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-01/nirs/sub-04_ses-01_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29636,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32256555557250977
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-01/nirs/sub-05_ses-01_task-ball_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29541,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36627326905727386
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-01/nirs/sub-05_ses-01_task-finger_run-1_nirs.snirf",
+   "warnings": [],
+   "n_ch": 162,
+   "types": {
+    "fnirs_cw_amplitude": 162
+   },
+   "n_fnirs": 162,
+   "sfreq": 14.947683334350586,
+   "n_times": 29898,
+   "sidecar_sfreq": 14.9477,
+   "sfreq_match": true,
+   "events_tsv": 45,
+   "annotations": 45,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31000491976737976
+   },
+   "wavelengths": [
+    750.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 3240
+ },
+ "sfreqs": [
+  14.947683334350584,
+  14.947683334350586,
+  14.947683334350588
+ ],
+ "annotations_total": 1133,
+ "verdict": "LOAD_OK",
+ "seconds": 21.3
+}

@@ -1,0 +1,59 @@
+{
+ "id": "mendeley_h52s5bvb43",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_h52s5bvb43/bids",
+ "n_recordings": 20,
+ "n_read": 20,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 20,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 20
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "V": 3240
+   },
+   "units_snirf": {
+    "none": 3240
+   },
+   "median_channel_sd_p50": 0.0723952,
+   "median_channel_sd_range": [
+    0.0136086,
+    1.14935
+   ],
+   "median_level_p50": 1.42604,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "14.9477": 20
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 1e-06,
+  "time_unit": {
+   "s": 20
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 20,
+  "events_total": 1133,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 7.2
+}

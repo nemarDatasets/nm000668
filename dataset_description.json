@@ -1,5 +1,5 @@
 {
-  "Name": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
+  "Name": "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/h52s5bvb43",
-    "https://data.mendeley.com/datasets/h52s5bvb43"
+    "https://data.mendeley.com/datasets/h52s5bvb43",
+    "https://doi.org/10.1016/j.neuroimage.2025.121644"
   ],
   "GeneratedBy": [
     {
