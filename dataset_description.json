@@ -31,5 +31,8 @@
       "URL": "https://data.mendeley.com/datasets/h52s5bvb43"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "EthicsApprovals": [
+    "The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”."
+  ]
 }

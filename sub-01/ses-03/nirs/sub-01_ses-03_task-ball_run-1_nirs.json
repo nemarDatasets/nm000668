@@ -14,5 +14,7 @@
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to C3, over left motor cortex, somatosensory cortex (see README)",
+  "CapManufacturersModelName": "custom"
 }
