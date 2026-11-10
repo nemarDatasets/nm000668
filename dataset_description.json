@@ -34,5 +34,14 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "EthicsApprovals": [
     "The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”."
+  ],
+  "Funding": [
+    "National Science Centre",
+    "The Slovenian Research and Innovation Agency",
+    "Deutsche Forschungsgemeinschaft",
+    "German Research Foundation, 505063244",
+    "National Science Centre Poland, 2021/43/I/ST7/02900",
+    "Slovenian Research and Innovation Agency, P2-0348",
+    "Slovenian Research and Innovation Agency, N1-0283"
   ]
 }
