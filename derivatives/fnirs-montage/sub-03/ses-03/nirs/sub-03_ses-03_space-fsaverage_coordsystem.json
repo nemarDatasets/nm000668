@@ -1,0 +1,53 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T4: heuristic: the declared frame does not fit: positions kept as they are (they lie in the fsaverage/MNI frame) (median scalp distance 5.7 mm; default candidate \"declared CapTrak head frame, optodes as given; head -> fsaverage MRI w\" 8.0 mm; frame chosen once for all montages of the dataset (median over montages)); re-tiered T4",
+  "ProvenanceTier": "T4",
+  "Heuristic": true,
+  "MontageID": "m23d4c4f2365a1cd8",
+  "MontageChannels": "montages/m23d4c4f2365a1cd8_channels.tsv",
+  "RecordingsDescribed": 2,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-03/ses-03/nirs/sub-03_ses-03_optodes.tsv",
+  "SourceCoordsystemFile": "sub-03/ses-03/nirs/sub-03_ses-03_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "CapTrak",
+  "SourceRecording": "sub-03/ses-01/nirs/sub-03_ses-01_task-finger_run-1_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": [
+    [
+      1000.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1000.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1000.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "TransformNote": "4x4 affine from the coordinates as stored in the SNIRF probe (T6: the source probe file), before LengthUnit, to fsaverage mm",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 14.312,
+    "median_mm": 30.56,
+    "frac_short": 0.2963
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit m",
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v26"
+}
