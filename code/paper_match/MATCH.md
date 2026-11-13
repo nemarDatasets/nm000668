@@ -2,7 +2,7 @@
 
 - Paper: Pichaya Tappayuthpijarn (first author) (2025). Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121644
 - Association: confirmed (data statement: Mendeley Data record with this article's title and the same seven creators: five healthy adults, OPM-MEG + fNIRS, ball squeeze and finger opposi [...]; N: 9 participants recorded (3 measured twice), 4 excluded, 5 retained for analysis / deposit 5 sub-* folders, 10 sessions, 20 SNIRF recordings; task: self-paced ball squeeze ('Ball') and sequential finger opposition ('Finger'), 20 s task / 20 s rest x 45 / deposit TaskName ball (10) and finger (10); device: in-house fibre-coupled fNIRS, 15 sources, 9 detectors, 15 Hz, 750/850 nm, with OPM-MEG / deposit 15 sources, 9 detectors, 81 pairs/file, 14.9477 Hz, wav [...]; authors: Tappayuthpijarn P, Wojtkiewicz S, Sawosz P, Jazbinšek V, Liebert A, Sander T, Marhl U (NeuroImage 2025) / deposit Authors: the same seven (Mendeley rec [...]).
-- Match made by the facts lane against commit c61206ba27329d970dac4bd1ff145f4a6e978fd6; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit c61206ba2732 of this dataset.
 - Licence of the copy used: tdm-only (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
