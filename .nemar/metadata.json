@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)",
-  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and functional near-infrared spectroscopy (fNIRS) recordings used to evaluate task-evoked neurovascular coupling in the human brain. Five healthy adults performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks. The fNIRS data (15 sources, 9 detectors, 750/850 nm) are provided in BIDS-NIRS/SNIRF format with events, over the left motor and somatosensory cortex.",
-  "methods_description": "In-house fibre-coupled fNIRS system with 15 sources and 9 detectors at 750 and 850 nm, sampled at about 15 Hz, recorded together with OPM-MEG. Participants performed ball squeeze and finger opposition tasks in 45 cycles of 20 s task and 20 s rest. Optodes were placed over left motor cortex relative to C3 in a custom helmet.",
+  "title": "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)",
+  "description": "This dataset contains simultaneous fNIRS recordings acquired alongside optically pumped magnetometer MEG (OPM-MEG) and structural MRI to evaluate task-evoked neurovascular coupling in the human brain. Five healthy adults performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks. The fNIRS data use an in-house fibre-coupled system with 15 sources and 9 detectors at 750 and 850 nm, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Custom fibre-coupled fNIRS (15 sources, 9 detectors, about 15 Hz, 750/850 nm) was placed over the left motor and somatosensory cortex using a custom helmet. Participants performed ball squeeze and finger opposition tasks in 45 cycles of 20 s task and 20 s rest, with OPM-MEG recorded in the same sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,22 +86,23 @@
       "term": "OPM-MEG"
     },
     {
+      "term": "neurovascular coupling"
+    },
+    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "Neurovascular Coupling",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069336"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     },
     {
-      "term": "motor task"
+      "term": "hand motor tasks"
     }
   ],
   "related_identifiers": [
@@ -126,6 +127,33 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Science Centre"
+    },
+    {
+      "funder_name": "The Slovenian Research and Innovation Agency"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "505063244"
+    },
+    {
+      "funder_name": "National Science Centre Poland",
+      "award_number": "2021/43/I/ST7/02900"
+    },
+    {
+      "funder_name": "Slovenian Research and Innovation Agency",
+      "award_number": "P2-0348"
+    },
+    {
+      "funder_name": "Slovenian Research and Innovation Agency",
+      "award_number": "N1-0283"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -146,32 +174,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Science Centre"
-    },
-    {
-      "funder_name": "The Slovenian Research and Innovation Agency"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft"
-    },
-    {
-      "funder_name": "National Science Centre Poland",
-      "award_number": "2021/43/I/ST7/02900"
-    },
-    {
-      "funder_name": "Slovenian Research and Innovation Agency",
-      "award_number": "P2-0348"
-    },
-    {
-      "funder_name": "Slovenian Research and Innovation Agency",
-      "award_number": "N1-0283"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "505063244"
-    }
-  ],
-  "source_hash": "af7249de5b1a52b0f276f480a15fd3531630b5263fada12cb20e41f3407afca4"
+  "source_hash": "af556f443a84be63b290e67c0aafbfc2cb078e043220ae53158792b3adad22d3"
 }
