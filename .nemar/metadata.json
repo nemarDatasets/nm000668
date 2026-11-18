@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)",
-  "description": "This dataset contains simultaneous fNIRS and optically pumped magnetometer MEG (OPM-MEG) recordings, together with MRI, from healthy adults. It was acquired to non-invasively evaluate neurovascular coupling during voluntary hand motor tasks (ball squeeze and finger opposition) with alternating task and rest blocks. This BIDS-NIRS copy contains 20 SNIRF recordings from 5 participants, recorded at two wavelengths (750 and 850 nm).",
-  "methods_description": "Neural activity was measured with OPM-MEG and hemodynamic responses with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, about 15 Hz, 750/850 nm) placed over the left motor and somatosensory cortex. Participants performed self-paced ball squeezing and sequential finger opposition in 45 blocks of 20 s task and 20 s rest. Data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "description": "This dataset combines fNIRS, optically pumped magnetometer MEG (OPM-MEG) and MRI recordings from healthy adults performing voluntary hand motor tasks. It was acquired to evaluate task-evoked neurovascular coupling by comparing neural activity with hemodynamic responses. The BIDS-NIRS (SNIRF) copy covers 5 participants and 20 recordings of self-paced ball squeezing and sequential finger opposition, with alternating task and rest blocks.",
+  "methods_description": "Hemodynamic responses were recorded with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, 750/850 nm, about 15 Hz) positioned over the left motor and somatosensory cortex. OPM-MEG was recorded at the same time. Participants performed a ball squeeze task and a finger opposition task, each in 20 s task and 20 s rest blocks repeated 45 times. Anatomical MRI was also acquired.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,23 +86,23 @@
       "term": "OPM-MEG"
     },
     {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
       "term": "neurovascular coupling"
     },
     {
       "term": "motor cortex"
     },
     {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "hand motor task"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
@@ -174,5 +174,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "8c840b9f529e64a22472bf26b5f25432e8258a2e5985f3d826c9cb123f5714cd"
+  "source_hash": "3159006ef6132fd1027912c812b8f4569e9db2d1c08af59d76e2c3375cc8efcb"
 }
