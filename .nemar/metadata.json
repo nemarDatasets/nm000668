@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)",
-  "description": "This dataset contains simultaneous fNIRS and OPM-MEG recordings, with accompanying MRI, from healthy adults performing voluntary hand motor tasks (ball squeezing and sequential finger opposition). It was acquired to non-invasively evaluate task-evoked neurovascular coupling in the human motor cortex. The data comprise 20 SNIRF recordings from 5 participants, converted to BIDS-NIRS from a public Mendeley Data release.",
-  "methods_description": "Hemodynamic responses were recorded with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, 750/850 nm, about 15 Hz) over the left motor and somatosensory cortex, together with OPM-MEG. Participants performed self-paced ball squeeze and finger opposition tasks in blocks of 20 s task and 20 s rest, repeated 45 times.",
+  "description": "This dataset contains simultaneous fNIRS and optically pumped magnetometer MEG (OPM-MEG) recordings, together with MRI, from healthy adults. It was acquired to non-invasively evaluate neurovascular coupling during voluntary hand motor tasks (ball squeeze and finger opposition) with alternating task and rest blocks. This BIDS-NIRS copy contains 20 SNIRF recordings from 5 participants, recorded at two wavelengths (750 and 850 nm).",
+  "methods_description": "Neural activity was measured with OPM-MEG and hemodynamic responses with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, about 15 Hz, 750/850 nm) placed over the left motor and somatosensory cortex. Participants performed self-paced ball squeezing and sequential finger opposition in 45 blocks of 20 s task and 20 s rest. Data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,9 +92,6 @@
       "term": "motor cortex"
     },
     {
-      "term": "hand motor task"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
@@ -103,6 +100,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hand motor task"
     }
   ],
   "related_identifiers": [
@@ -138,6 +138,10 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "505063244"
+    },
+    {
       "funder_name": "National Science Centre Poland",
       "award_number": "2021/43/I/ST7/02900"
     },
@@ -148,10 +152,6 @@
     {
       "funder_name": "Slovenian Research and Innovation Agency",
       "award_number": "N1-0283"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "505063244"
     }
   ],
   "resource_type_general": "Dataset",
@@ -174,5 +174,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "a16f28611a38f03f2fd75984c259b2525208f730d05cd1b4cd66c18f2fde645b"
+  "source_hash": "8c840b9f529e64a22472bf26b5f25432e8258a2e5985f3d826c9cb123f5714cd"
 }
