@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)",
-  "description": "This dataset combines fNIRS, optically pumped magnetometer MEG (OPM-MEG) and MRI recordings from healthy adults performing voluntary hand motor tasks. It was acquired to evaluate task-evoked neurovascular coupling by comparing neural activity with hemodynamic responses. The BIDS-NIRS (SNIRF) copy covers 5 participants and 20 recordings of self-paced ball squeezing and sequential finger opposition, with alternating task and rest blocks.",
-  "methods_description": "Hemodynamic responses were recorded with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, 750/850 nm, about 15 Hz) positioned over the left motor and somatosensory cortex. OPM-MEG was recorded at the same time. Participants performed a ball squeeze task and a finger opposition task, each in 20 s task and 20 s rest blocks repeated 45 times. Anatomical MRI was also acquired.",
+  "description": "This dataset contains simultaneous fNIRS and OPM-MEG recordings, plus MRI, from healthy adults performing voluntary hand motor tasks. It was acquired to evaluate task-evoked neurovascular coupling by combining neural activity measured with optically pumped magnetometers and hemodynamic responses measured with fNIRS. The BIDS-NIRS (SNIRF) copy covers 5 participants and 20 recordings of two tasks, ball squeeze and finger opposition.",
+  "methods_description": "A custom fibre-coupled fNIRS system with 15 sources and 9 detectors (750/850 nm, about 15 Hz) was placed over the left motor and somatosensory cortex, following the 10-20 system with reference to C3. Participants performed self-paced ball squeezing and sequential finger opposition in blocks of 20 s task and 20 s rest, repeated 45 times. OPM-MEG was recorded together with fNIRS, and structural MRI was also acquired.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,23 +86,23 @@
       "term": "OPM-MEG"
     },
     {
+      "term": "neurovascular coupling"
+    },
+    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "neurovascular coupling"
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
       "term": "motor cortex"
     },
     {
       "term": "hand motor task"
-    },
-    {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
@@ -138,7 +138,7 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "funder_name": "German Research Foundation (Deutsche Forschungsgemeinschaft)",
       "award_number": "505063244"
     },
     {
@@ -174,5 +174,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "3159006ef6132fd1027912c812b8f4569e9db2d1c08af59d76e2c3375cc8efcb"
+  "source_hash": "5ad960f03711d42fb51b837dcd04f495d088b204b153bb1edef2c54558e20a94"
 }
