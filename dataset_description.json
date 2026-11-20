@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)",
+  "Name": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
