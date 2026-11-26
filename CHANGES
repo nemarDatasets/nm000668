@@ -1,3 +1,6 @@
+1.0.12 2026-11-26
+  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored under sourcedata/mendeley_h52s5bvb43/, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. sourcedata/README updated. Signal data and BIDS files unchanged.
+
 1.0.11
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
 

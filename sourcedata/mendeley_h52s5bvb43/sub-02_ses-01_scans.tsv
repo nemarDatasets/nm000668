@@ -1,1 +1,5 @@
-/annex/objects/SHA256E-s317--efda393b2157382d7b6a616f0677543803933018b528bed94d501edfcb5ad286.tsv
+﻿filename	acq_time
+meg/sub-02_ses-01_task-ball_run-01_meg.fif	2025-07-01T00:00:00
+meg/sub-02_ses-01_task-finger_run-01_meg.fif	2025-07-01T00:00:00
+nirs/sub-02_ses-01_task-ball_run-01_nirs.snirf	2025-07-01T00:00:00
+nirs/sub-02_ses-01_task-finger_run-01_nirs.snirf	2025-07-01T00:00:00
