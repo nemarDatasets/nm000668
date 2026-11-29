@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset supports evaluation of task-evoked neurovascular coupling in the human brain during voluntary hand motor tasks. It combines optically pumped magnetometer MEG (OPM-MEG) with fNIRS (750/850 nm) recordings from five healthy adults performing self-paced ball squeezing and sequential finger opposition. The fNIRS recordings are provided in BIDS-NIRS (SNIRF) format, with MRI and OPM-MEG files left in the source repository.",
-  "methods_description": "Five healthy adults performed ball squeeze and finger opposition tasks in a block design of 20 s task and 20 s rest, repeated 45 times. Hemodynamic activity was recorded with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, about 15 Hz, 750 and 850 nm) placed over the left motor and somatosensory cortex. Neural activity was recorded simultaneously with OPM-MEG, and MRI was also acquired.",
+  "description": "This dataset supports evaluation of task-evoked neurovascular coupling in the human brain during voluntary hand motor tasks. It combines optically pumped magnetometer MEG (OPM-MEG) with fNIRS (750/850 nm) recordings from five healthy adults performing self-paced ball squeezing and sequential finger opposition, with accompanying MRI. This copy contains the fNIRS recordings converted to BIDS-NIRS (SNIRF), with events and optode positions.",
+  "methods_description": "Five healthy adults performed ball squeeze and finger opposition tasks in a block design (20 s task / 20 s rest, 45 repetitions). Hemodynamic activity was recorded with an in-house fibre-coupled fNIRS system (15 sources, 9 detectors, about 15 Hz, 750 and 850 nm) placed over the left motor and somatosensory cortex, together with OPM-MEG. MRI was also acquired.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -138,10 +138,6 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "505063244"
-    },
-    {
       "funder_name": "National Science Centre Poland",
       "award_number": "2021/43/I/ST7/02900"
     },
@@ -152,6 +148,10 @@
     {
       "funder_name": "Slovenian Research and Innovation Agency",
       "award_number": "N1-0283"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "505063244"
     }
   ],
   "resource_type_general": "Dataset",
@@ -160,7 +160,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.68 GB (150 files)"
+    "6.08 GB (190 files)"
   ],
   "formats": [
     ".fif",
