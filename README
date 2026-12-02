@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 This dataset was acquired to non-invasively evaluate neurovascular coupling (NVC) in the human brain during voluntary motor tasks. Neural activity was measured with magnetoencephalography (MEG) using optically pumped magnetometers (OPM), and hemodynamic responses were measured using functional [...]
 
+
+## Citation and contact
+
+Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, Marhl, Urban. "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging". https://data.mendeley.com/datasets/h52s5bvb43. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:h52s5bvb43)
@@ -19,6 +24,17 @@ This dataset was acquired to non-invasively evaluate neurovascular coupling (NVC
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Candidate paper (census link probable, not confirmed): doi:10.1016/j.neuroimage.2025.121644 (Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”..
+
+
+## At a glance
+
+- 5 participant(s); 40 SNIRF recording(s); task(s): ball, finger; device (sidecar): SNIRF; sampling 14.9477 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

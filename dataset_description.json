@@ -27,11 +27,11 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/h52s5bvb43",
+      "DOI": "10.17632/h52s5bvb43",
       "URL": "https://data.mendeley.com/datasets/h52s5bvb43"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "HowToAcknowledge": "Please cite Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, Marhl, Urban. \"Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging\". https://data.mendeley.com/datasets/h52s5bvb43, and this NEMAR deposit.",
   "EthicsApprovals": [
     "The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”."
   ],
@@ -44,5 +44,5 @@
     "Slovenian Research and Innovation Agency, P2-0348",
     "Slovenian Research and Innovation Agency, N1-0283"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
