@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset supports non-invasive evaluation of neurovascular coupling in the human brain during voluntary hand motor tasks. It combines optically pumped magnetometer MEG (OPM-MEG), which measures neural activity, with fNIRS, which measures hemodynamic responses, plus MRI, in five healthy adults performing ball squeeze and finger opposition tasks. The fNIRS recordings are provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "A custom fibre-coupled fNIRS system (15 sources, 9 detectors, 750/850 nm, about 15 Hz) was used together with OPM-MEG over the left motor and somatosensory cortex. Participants performed self-paced ball squeezing and sequential finger opposition in a block design of 20 s task and 20 s rest, repeated 45 times.",
+  "description": "This dataset supports non-invasive evaluation of task-evoked neurovascular coupling in the human brain by combining optically pumped magnetometer MEG (OPM-MEG) with functional near-infrared spectroscopy (fNIRS). Five healthy adults performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks. The release is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data deposit.",
+  "methods_description": "In-house fibre-coupled fNIRS with 15 sources and 9 detectors (750 and 850 nm, about 15 Hz) was recorded together with OPM-MEG over the left motor and somatosensory cortex, placed according to the 10-20 system with reference to C3. The tasks were a self-paced ball squeeze and sequential finger opposition, each with 45 blocks of 20 s task and 20 s rest. MRI was also acquired, and a custom helmet was used.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -99,10 +99,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "motor cortex"
-    },
-    {
-      "term": "hand motor tasks"
+      "term": "motor task"
     }
   ],
   "related_identifiers": [
@@ -138,7 +135,7 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "funder_name": "German Research Foundation (Deutsche Forschungsgemeinschaft)",
       "award_number": "505063244"
     },
     {
@@ -174,5 +171,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ec4f435f7dd6d0c9995f8f10f954e3cc871e5225b46b2fe82142be2575326463"
+  "source_hash": "874c3b99fc11fb3202435e48500de467de871ea5f2c4e41c9412026fb8d0e45a"
 }
