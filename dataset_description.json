@@ -13,8 +13,8 @@
     "Marhl, Urban"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/h52s5bvb43",
-    "https://data.mendeley.com/datasets/h52s5bvb43",
+    "https://doi.org/10.17632/h52s5bvb43.1",
+    "https://data.mendeley.com/datasets/h52s5bvb43/1",
     "https://doi.org/10.1016/j.neuroimage.2025.121644"
   ],
   "GeneratedBy": [
@@ -27,11 +27,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17632/h52s5bvb43",
-      "URL": "https://data.mendeley.com/datasets/h52s5bvb43"
+      "DOI": "10.17632/h52s5bvb43.1",
+      "URL": "https://data.mendeley.com/datasets/h52s5bvb43/1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, Marhl, Urban. \"Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging\". https://data.mendeley.com/datasets/h52s5bvb43, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, & Marhl, Urban (2025), \"Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging\" (Mendeley Data Version 1, https://doi.org/10.17632/h52s5bvb43.1), Tappayuthpijarn et al. (2026, NeuroImage, 325, 121644, https://doi.org/10.1016/j.neuroimage.2025.121644), and this NEMAR deposit.",
   "EthicsApprovals": [
     "The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”."
   ],
@@ -44,5 +45,5 @@
     "Slovenian Research and Innovation Agency, P2-0348",
     "Slovenian Research and Innovation Agency, N1-0283"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }

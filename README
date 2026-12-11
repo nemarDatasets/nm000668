@@ -1,101 +1,61 @@
 # Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
 
-fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026).
+Continuous-wave fNIRS recordings (fNIRS-only BIDS scope) from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during voluntary hand motor tasks in healthy adults (Tappayuthpijarn et al., *NeuroImage* 2026).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121644-blue)](https://doi.org/10.1016/j.neuroimage.2025.121644)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+NEMAR BIDS-NIRS (BIDS 1.10.0, SNIRF) release containing the 20 converted fNIRS `.snirf` recordings (`5` participants across `10` sessions, `10.62 hours`) from Mendeley Data Version 1 (`10.17632/h52s5bvb43.1`, `CC-BY-4.0`). Concurrent OPM-MEG (`.fif`) and anatomical T1-weighted MRI (`*_T1w.nii.gz`) files are omitted from this fNIRS release and remain available at the cited Mendeley Data Version 1 record.
 
-## Original description (repository metadata, shortened)
+## Original description (repository metadata)
 
-This dataset was acquired to non-invasively evaluate neurovascular coupling (NVC) in the human brain during voluntary motor tasks. Neural activity was measured with magnetoencephalography (MEG) using optically pumped magnetometers (OPM), and hemodynamic responses were measured using functional [...]
-
+This dataset was acquired to non-invasively evaluate neurovascular coupling (NVC) in the human brain during voluntary motor tasks. Neural activity was measured with magnetoencephalography (MEG) using optically pumped magnetometers (OPM), and hemodynamic responses were measured using functional near-infrared spectroscopy (fNIRS) over left sensorimotor cortex during self-paced ball squeezing and sequential finger opposition.
 
 ## Citation and contact
 
-Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, Marhl, Urban. "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging". https://data.mendeley.com/datasets/h52s5bvb43. This deposit is a signal-identical BIDS conversion of that release.
+Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Vojko, Liebert, Adam, Sander, Tilmann, & Marhl, Urban (2025). "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging" (Version 1). Mendeley Data, `doi:10.17632/h52s5bvb43.1` (https://data.mendeley.com/datasets/h52s5bvb43/1, CC-BY-4.0). Companion article: Tappayuthpijarn et al. (2026). Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging. *NeuroImage*, 325, 121644 (https://doi.org/10.1016/j.neuroimage.2025.121644).
 
 ## Source
 
-- Repository: mendeley (mendeley:h52s5bvb43)
-- Dataset DOI: https://doi.org/10.17632/h52s5bvb43
-- URL: https://data.mendeley.com/datasets/h52s5bvb43
+- Repository: Mendeley Data (`mendeley:h52s5bvb43`, Version 1, published 2025-12-16)
+- Dataset DOI: https://doi.org/10.17632/h52s5bvb43.1
+- URL: https://data.mendeley.com/datasets/h52s5bvb43/1
 - Creators (repository metadata): Tappayuthpijarn, Pichaya; Wojtkiewicz, Stanislaw; Sawosz, Piotr; Jazbinšek, Vojko; Liebert, Adam; Sander, Tilmann; Marhl, Urban
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Candidate paper (census link probable, not confirmed): doi:10.1016/j.neuroimage.2025.121644 (Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging)
+- Associated paper (confirmed): https://doi.org/10.1016/j.neuroimage.2025.121644 (*NeuroImage*, 2026, Vol. 325, 121644)
 
+## Licence and ethics status (2026-12-11)
 
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”..
-
+- Licence recorded for this deposit: `CC-BY-4.0` (matching the Creative Commons Attribution 4.0 International licence declared on Mendeley Data Version 1 `10.17632/h52s5bvb43.1`).
+- Ethics approvals recorded in `dataset_description.json`: `"The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”."` (verbatim from Tappayuthpijarn et al., 2026, Section 2.1, `doi:10.1016/j.neuroimage.2025.121644`).
+- Informed consent (Tappayuthpijarn et al., 2026, Section 2.1): `"All participants were informed about the experimental procedures and provided written informed consent before participation."`
 
 ## At a glance
 
-- 5 participant(s); 40 SNIRF recording(s); task(s): ball, finger; device (sidecar): SNIRF; sampling 14.9477 Hz (conversion is signal-identical; details in Conversion below).
+- 5 participants (`10` sessions total); `20` SNIRF recordings (`10.62 hours` total; `10` `task-ball` runs and `10` `task-finger` runs); in-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (`15` sources, `9` detectors, `81` source-detector pairs = `162` channels; `14.9477 Hz` sampling rate).
 
-## Contents of this copy
+## Contents of this BIDS release and omitted upstream modalities
 
-- Recordings converted: 20 of 20 selected (snirf files in the release); subjects: 5; total duration: 10.618 h.
-- fNIRS recording files found by the census, by format: {'snirf': 20}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'fif': 20, 'nii.gz': 5, '': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): ball, finger.
-- Device (census): Wearable/custom.
-- Wavelengths (census, nm): 750; 850.
-- Signal type: channels.tsv type/units/status of 20 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+- Recordings included: 20 of 20 fNIRS `.snirf` recordings across 5 participants (`10.618 h` total duration; 3 sessions each for two participants, 2 sessions for one participant, and 1 session each for two participants, with one `task-ball` and one `task-finger` run per session).
+- Tasks (`task-*` BIDS entities): `ball` (self-paced rubber ball squeezing) and `finger` (sequential thumb-to-finger opposition), each structured as 45 alternating 20 s task and 20 s rest blocks (`1,133` total events across the 20 `*_events.tsv` tables).
+- Signal type: raw continuous-wave light amplitude (`SNIRF dataType 1`, `162` channels per recording = `3,240` channel time series total; `channels.tsv` preserves upstream `V` units and channel status).
+- Omitted upstream modalities and files: the 5 T1-weighted NIfTI anatomical MRI volumes (`*_T1w.nii.gz`), the 20 concurrent OPM-MEG `.fif` recordings and `*_meg.json` sidecars, the 10 upstream `*_scans.tsv` tables, the 20 duplicate source `.snirf` copies formerly mirrored under `sourcedata/mendeley_h52s5bvb43/`, and `sourcedata/subject_map.tsv` are omitted from this fNIRS release and remain available at https://data.mendeley.com/datasets/h52s5bvb43/1 (`doi:10.17632/h52s5bvb43.1`).
 
-## Participants
+## Participants and reconciliation with Tappayuthpijarn et al. (2026)
 
-- participants.tsv lists the 5 converted subjects. Columns age, sex, hand, weight, height come from the source participants.tsv or the recording file headers (5 subjects).
-- Census value, age range: 28.0-63.0 years (source: BIDS participants.tsv).
-- Census value, sex split: 1 F / 4 M (source: BIDS participants.tsv).
+- `participants.tsv` lists the 5 participants included in the public Mendeley Data deposit with `age` (28–63 years), `sex` (1 F, 4 M), `hand`, `weight`, and `height` copied from the upstream BIDS `participants.tsv`.
+- Cohort size note: Tappayuthpijarn et al. (2026, Section 2.1 & Section 3) report 9 participants recorded across two measurement campaigns (3 measured in repeated sessions), of whom 4 were excluded (3 with fewer than 20 usable long fNIRS channels and 1 with strong magnetic artifacts), leaving the 5 analysed participants (`10` sessions, `20` fNIRS runs) deposited by the authors on Mendeley Data.
 
-## Conversion
+## Conversion and SNIRF metadata hygiene
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 20 of 20 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Each upstream `.snirf` file was copied with raw `dataTimeSeries`, `time`, `probe`, `stim`, and `aux` arrays preserved without filtering, resampling, cropping, or rescaling.
+- In `/nirs/metaDataTags`, `SubjectID` was set to the BIDS participant label and `MeasurementDate` was coarsened to 1 January of the recording year (`2024-01-01` or `2025-01-01`). `sourcedata/subject_map.tsv` and `sourcedata/mendeley_h52s5bvb43/` are omitted from this public repository.
+- All 20 SNIRF recordings open cleanly with `mne.io.read_raw_snirf`.
+- Optode positions: 3D optode coordinates and `coordsystem.json` metadata from the upstream BIDS release are preserved (custom helmet aligned to 10-20 site `C3` over left sensorimotor cortex). The SNIRF probe includes all 81 recorded source-detector pairs (comprising the 46 ~30 mm long-separation channels analysed in Tappayuthpijarn et al., 2026 plus ~15 mm short-separation channels).
 
-## Optode positions
+## Derivatives, code, and quality checks
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 1133 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 20 runs the source BIDS events.tsv was copied as is (it is the curated event list).
-- Condition labels found by the census: task; rest.
-
-## Known gaps
-
-- no associated paper identified.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/mendeley_h52s5bvb43/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.neuroimage.2025.121644
-
-## Paper and verification
-
-- Paper: Pichaya Tappayuthpijarn (first author) (2025). Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121644
-- Association with this dataset: confirmed (data statement: Mendeley Data record with this article's title and the same seven creators: five healthy adults, OPM-MEG + fNIRS, ball squeeze and finger opposi [...]; N: 9 participants recorded (3 measured twice), 4 excluded, 5 retained for analysis / deposit 5 sub-* folders, 10 sessions, 20 SNIRF recordings; task: self-paced ball squeeze ('Ball') and sequential finger opposition ('Finger'), 20 s task / 20 s rest x 45 / deposit TaskName ball (10) and finger (10); device: in-house fibre-coupled fNIRS, 15 sources, 9 detectors, 15 Hz, 750/850 nm, with OPM-MEG / deposit 15 sources, 9 detectors, 81 pairs/file, 14.9477 Hz, wav [...]; authors: Tappayuthpijarn P, Wojtkiewicz S, Sawosz P, Jazbinšek V, Liebert A, Sander T, Marhl U (NeuroImage 2025) / deposit Authors: the same seven (Mendeley rec [...]).
-- Checked against this deposit at commit c61206ba2732 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-- Agrees (4): device.wavelengths_nm (750, 850); device.sampling_rate_hz (15); placement.n_sources (15); placement.n_detectors (9).
-- Filled in from the paper (3): CapManufacturersModelName = custom in *_nirs.json (20 files) (doi:10.1016/j.neuroimage.2025.121644, body, paragraph 26); NIRSPlacementScheme = montage according to the 10-20 system, with reference to C3, over left motor cortex, somatosensory cortex (see README) in *_nirs.json (20 files) (doi:10.1016/j.neuroimage.2025.121644, MRI acquisition and custom helmet design, paragraph 41; rule: descriptive); EthicsApprovals = The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”. in dataset_description.json (doi:10.1016/j.neuroimage.2025.121644, Task design, paragraph 38).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): device.short_separation (yes); device.short_distance_mm (15); placement.sd_distance_mm (30, 15); placement.regions (left motor cortex, somatosensory cortex); placement.digitized (no); participants.population (adults).
-- Disagrees (3): device.make: deposit SNIRF, paper in-house (custom-built fibre-coupled system); placement.n_channels: deposit 81, paper 46; participants.n: deposit 5, paper 9. The data were kept; see Known issues.
-- Ethics (paper): "The study was approved by the PTB institutional review board (IRB) with ID 2021–2 and title “fNIRS-OPM imager”." (doi:10.1016/j.neuroimage.2025.121644, Task design, paragraph 38); consent: "All participants were informed about the experimental procedures and provided written informed consent before participation.".
-
-## Known issues
-
-- Paper/report check, device.make: the paper states in-house (custom-built fibre-coupled system) (doi:10.1016/j.neuroimage.2025.121644, fNIRS instrument and processing, paragraph 42); the deposited data show SNIRF (match note: no manufacturer or model name; the record calls it an in-house built fibre-coupled fNIRS system). The data were kept as released (raw data are the reference).
-- Paper/report check, placement.n_channels: the paper states 46 (doi:10.1016/j.neuroimage.2025.121644, fNIRS instrument and processing, paragraph 45); the deposited data show 81 (match note: 46 long (~3 cm) channels: the inclusion rule of at least 20 good long channels is given as about 43 % of all long channels; the number of 1.5 cm short channels is not stated (the release has 81 pairs [...]). The data were kept as released (raw data are the reference).
-- Paper/report check, participants.n: the paper states 9 (doi:10.1016/j.neuroimage.2025.121644, Task design ; Results, paragraph 38); the deposited data show 5 (match note: 9 recorded in two campaigns (3 of them measured twice); 4 excluded (3 with fewer than 20 usable fNIRS channels, 1 with strong magnetic artifacts); 5 analysed. The release holds 5 subjects (10 sessions [...]). The data were kept as released (raw data are the reference).
+- `derivatives/neuralreport/`: 4-file automated signal quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) generated by `NeuralReport` across all 20 SNIRF files.
+- `derivatives/fnirs-montage/`: `fsaverage` montage projection derivative (35 text/JSON/TSV files).
+- `sourcedata/README` and `sourcedata/LICENCE-source.txt`: upstream Mendeley Data Version 1 provenance and `CC-BY-4.0` licence record.
+- `code/`: conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), paper-match audit (`code/paper_match/`), and channel/unit quality checks (`code/qc/`, 0 outlier recordings).

@@ -1,4 +1,4 @@
-Licence of the original release (mendeley:h52s5bvb43) as stated by the source: CC-BY-4.0
+Licence of the original release (mendeley:h52s5bvb43, DOI 10.17632/h52s5bvb43.1, Version 1) as stated by the source: CC-BY-4.0
 Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
 Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open
+Redistribution: open under CC-BY-4.0

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset supports non-invasive evaluation of task-evoked neurovascular coupling in the human brain by combining optically pumped magnetometer MEG (OPM-MEG) with functional near-infrared spectroscopy (fNIRS). Five healthy adults performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks. The release is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data deposit.",
-  "methods_description": "In-house fibre-coupled fNIRS with 15 sources and 9 detectors (750 and 850 nm, about 15 Hz) was recorded together with OPM-MEG over the left motor and somatosensory cortex, placed according to the 10-20 system with reference to C3. The tasks were a self-paced ball squeeze and sequential finger opposition, each with 45 blocks of 20 s task and 20 s rest. MRI was also acquired, and a custom helmet was used.",
+  "description": "This BIDS-NIRS (SNIRF) release contains the 20 raw functional near-infrared spectroscopy (fNIRS) recordings (5 healthy adults across 10 sessions, 10.62 hours) from the integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during self-paced ball squeezing and sequential finger opposition. Concurrent OPM-MEG (.fif) and anatomical T1-weighted MRI (.nii.gz) files are omitted from this fNIRS release and remain at Mendeley Data Version 1 (doi:10.17632/h52s5bvb43.1).",
+  "methods_description": "In-house fibre-coupled continuous-wave fNIRS with 15 sources and 9 detectors (750 and 850 nm, 14.9477 Hz, 81 source-detector pairs = 162 channels) was recorded over left motor and somatosensory cortex (10-20 reference C3) during self-paced ball squeezing and sequential finger opposition (45 alternating 20 s task and 20 s rest blocks per run).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,7 +104,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17632/h52s5bvb43",
+      "identifier": "10.17632/h52s5bvb43.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
@@ -157,11 +157,10 @@
     "nirs"
   ],
   "sizes": [
-    "6.08 GB (190 files)"
+    "670 MB (20 SNIRF recordings, 10.62 h)"
   ],
   "formats": [
-    ".fif",
-    ".gz",
+    ".html",
     ".json",
     ".md",
     ".py",

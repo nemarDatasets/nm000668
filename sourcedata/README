@@ -1,27 +1,13 @@
-# sourcedata of this NEMAR copy
+# Source Metadata
 
-## mendeley_h52s5bvb43/: the original release, exactly as downloaded
+- Upstream dataset title: Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
+- Repository: Mendeley Data (Version 1, published 2025-12-16)
+- Source DOI: 10.17632/h52s5bvb43.1 (https://doi.org/10.17632/h52s5bvb43.1)
+- Source URL: https://data.mendeley.com/datasets/h52s5bvb43/1
+- Creators: Tappayuthpijarn, Pichaya; Wojtkiewicz, Stanislaw; Sawosz, Piotr; Jazbinšek, Vojko; Liebert, Adam; Sander, Tilmann; Marhl, Urban
+- Licence: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see `sourcedata/LICENCE-source.txt`
+- Companion paper: Tappayuthpijarn, P., Wojtkiewicz, S., Sawosz, P., Jazbinšek, V., Liebert, A., Sander, T., & Marhl, U. (2026). Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging. NeuroImage, 325, 121644. https://doi.org/10.1016/j.neuroimage.2025.121644
 
-- Source: mendeley mendeley:h52s5bvb43, DOI https://doi.org/10.17632/h52s5bvb43, URL https://data.mendeley.com/datasets/h52s5bvb43
-- Title (repository metadata): Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
-- Retrieved: 2026-11-04T07:31:01Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 179 of 179 original files (4,270,033,253 of 4,270,033,253 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: mendeley_h52s5bvb43/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 179}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 181 files) are not part of the release and are not included.
+## Omitted upstream multimodal and anatomical files
 
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: mendeley_h52s5bvb43/EXCLUDED.tsv.
-- Dates and times: 30 included files contain date strings (acquisition dates/times as released by the authors). In the 10 `*_scans.tsv` tables, `acq_time` was coarsened on 2026-11-26 for de-identification (day of month set to 01, time of day set to 00:00:00; year and month kept); MANIFEST.tsv still lists the sha256 of their original upstream bytes. All other date strings are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Paper
-
-- Not included as PDF (no_oa_pdf_location: no open-access PDF found). Citation: Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging, NeuroImage 2025, https://doi.org/10.1016/j.neuroimage.2025.121644.
-
-
-## Changes in version 1.0.13 (2026-11-29)
-
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.13 for the list. The upstream record (SourceDatasets) still holds the original files.
+All files formerly mirrored under `sourcedata/mendeley_h52s5bvb43/` — specifically the 5 T1-weighted anatomical MRI NIfTI volumes (`*_T1w.nii.gz`), the 20 concurrent OPM-MEG recordings (`*_meg.fif` and `*_meg.json`), the 10 upstream `*_scans.tsv` tables carrying `acq_time` dates, the 20 duplicate `*_nirs.snirf` source copies and sidecars, and `sourcedata/subject_map.tsv` — are omitted from this fNIRS-only BIDS release. The complete multimodal OPM-MEG, anatomical MRI, and fNIRS source package remains publicly available at Mendeley Data Version 1 (https://data.mendeley.com/datasets/h52s5bvb43/1, `doi:10.17632/h52s5bvb43.1`).
