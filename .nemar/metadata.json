@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "Concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from 5 healthy adults across 10 sessions, acquired to evaluate task-evoked neurovascular coupling. Participants performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks, with measurements over left sensorimotor cortex. The BIDS release includes 20 fNIRS (SNIRF) and 20 OPM-MEG (FIF) recordings.",
-  "methods_description": "fNIRS was recorded with an in-house fibre-coupled continuous-wave system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, ~14.95 Hz). OPM-MEG used QuSpin sensors (18 sensors; QZFM-Gen2/Gen3 in 2024, Neuro-1 system with triple-axis Gen3 in 2025), sampled at 375-750 Hz. Tasks were 45 alternating 20 s task and 20 s rest blocks of ball squeezing or finger opposition.",
+  "description": "Concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults across ten sessions, acquired to evaluate task-evoked neurovascular coupling. Participants performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks, with recordings over left sensorimotor cortex. The BIDS release contains 20 fNIRS runs in SNIRF format and 20 matching OPM-MEG runs in FIF format.",
+  "methods_description": "Neural activity was recorded with QuSpin OPM-MEG systems: 18 sensors in 2024 sessions, and the Neuro-1 system with 18 triple-axis sensors in 2025 sessions. Hemodynamic responses were recorded with an in-house fibre-coupled continuous-wave fNIRS device at 750 and 850 nm (15 sources, 9 detectors, 162 channels, about 14.95 Hz). Tasks were designed as 45 alternating 20 s task and rest blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -175,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "20b3dc7198bcebffb8306864364f79bf0205548406d57bb8e42488a32a3b6b4e"
+  "source_hash": "b3e1b085f2c8125c89814f7bcae57f87f0335964d4e92fdf836ce6f32e235a22"
 }
