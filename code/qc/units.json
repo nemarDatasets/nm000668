@@ -1,7 +1,7 @@
 {
  "id": "mendeley_h52s5bvb43",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_h52s5bvb43/bids",
+ "tree": "<PATH_TO_DATA>/fnirs-bids-20261104/work/mendeley_h52s5bvb43/bids",
  "n_recordings": 20,
  "n_read": 20,
  "read_errors": [],

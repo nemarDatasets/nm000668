@@ -1,6 +1,11 @@
+1.0.17	2026-12-25
+	- Updated README to match the current file tree and documented the provenance and defacing statement of the T1-weighted volumes held in earlier versions.
+	- Corrected Manufacturer in the *_nirs.json sidecars (in-house built system; it was the file format name).
+	- Replaced workstation paths and contact addresses in code/ with placeholders.
+
 1.0.16 2026-12-12
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Pinned SourceDatasets, ReferencesAndLinks, HowToAcknowledge, README, sourcedata/README, and .nemar/metadata.json to Mendeley Data Version 1 (DOI 10.17632/h52s5bvb43.1, URL https://data.mendeley.com/datasets/h52s5bvb43/1, Version '1').
+  - Pinned SourceDatasets, ReferencesAndLinks, HowToAcknowledge, README, source notes, and .nemar/metadata.json to Mendeley Data Version 1 (DOI 10.17632/h52s5bvb43.1, URL https://data.mendeley.com/datasets/h52s5bvb43/1, Version '1').
   - Omitted the 5 T1-weighted NIfTI anatomical volumes (*_T1w.nii.gz), 20 concurrent OPM-MEG .fif recordings, 10 date-bearing *_scans.tsv tables, duplicate SNIRF copies under sourcedata/mendeley_h52s5bvb43/, and sourcedata/subject_map.tsv from this fNIRS release.
   - Removed false no-licence boilerplate and reconciled README with the published NeuroImage companion article (Tappayuthpijarn et al., 2026, doi:10.1016/j.neuroimage.2025.121644; 20 SNIRF recordings across 5 participants / 10 sessions, 10.62 h).
   - Added .gitattributes and regular-Git 4-file derivatives/neuralreport/ quality-control summary.
@@ -24,10 +29,10 @@
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-26
-  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored under sourcedata/mendeley_h52s5bvb43/, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. sourcedata/README updated. Signal data and BIDS files unchanged.
+  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored under sourcedata/mendeley_h52s5bvb43/, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. Source notes updated. Signal data and BIDS files unchanged.
 
 1.0.11
-  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
+  - Removed the remaining notes that described this dataset as unpublished (source and code notes); the licence of the source permits redistribution
 
 1.0.10
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution

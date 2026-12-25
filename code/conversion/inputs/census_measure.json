@@ -1,7 +1,7 @@
 {
  "cid": "mendeley:h52s5bvb43",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/h52s5bvb43",
+ "target_dir": "<PATH_TO_DATA>/fnirs500-20261103/data/mendeley/h52s5bvb43",
  "time": "2026-11-04T13:54:34Z",
  "recordings": [
   {
