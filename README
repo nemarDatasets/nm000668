@@ -1,5 +1,7 @@
 # Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Continuous-wave fNIRS recordings (fNIRS-only BIDS scope) from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during voluntary hand motor tasks in healthy adults (Tappayuthpijarn et al., *NeuroImage* 2026).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121644-blue)](https://doi.org/10.1016/j.neuroimage.2025.121644)
