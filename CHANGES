@@ -2,6 +2,7 @@
 	- Added the 20 concurrent OPM-MEG recordings (*_meg.fif) with their sidecars, channel tables and coordinate-system files. The acquisition date was removed from the FIF headers; samples are unchanged.
 	- MEG sidecars: Manufacturer set to QuSpin as stated in the source record (upstream sidecars say Elekta).
 	- code/: the conversion script now reads a local download of the source release (SOURCE_DIR), since sourcedata/ is no longer in this repository.
+	- README: number of marked task blocks per run corrected (sub-03 ses-02 runs are shorter).
 	- README: MEG section added, omitted upstream files listed, and checksum evidence for the files held in earlier versions extended.
 
 1.0.17	2026-12-25
