@@ -6,7 +6,7 @@
 1.0.16 2026-12-12
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Pinned SourceDatasets, ReferencesAndLinks, HowToAcknowledge, README, source notes, and .nemar/metadata.json to Mendeley Data Version 1 (DOI 10.17632/h52s5bvb43.1, URL https://data.mendeley.com/datasets/h52s5bvb43/1, Version '1').
-  - Omitted the 5 T1-weighted NIfTI anatomical volumes (*_T1w.nii.gz), 20 concurrent OPM-MEG .fif recordings, 10 date-bearing *_scans.tsv tables, duplicate SNIRF copies under sourcedata/mendeley_h52s5bvb43/, and sourcedata/subject_map.tsv from this fNIRS release.
+  - Omitted the 5 T1-weighted NIfTI anatomical volumes (*_T1w.nii.gz), 20 concurrent OPM-MEG .fif recordings, 10 date-bearing *_scans.tsv tables, duplicate SNIRF copies with the source copies, and the participant-code table from this fNIRS release.
   - Removed false no-licence boilerplate and reconciled README with the published NeuroImage companion article (Tappayuthpijarn et al., 2026, doi:10.1016/j.neuroimage.2025.121644; 20 SNIRF recordings across 5 participants / 10 sessions, 10.62 h).
   - Added .gitattributes and regular-Git 4-file derivatives/neuralreport/ quality-control summary.
 
@@ -29,13 +29,13 @@
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-26
-  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored under sourcedata/mendeley_h52s5bvb43/, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. Source notes updated. Signal data and BIDS files unchanged.
+  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored with the source copies, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. Source notes updated. Signal data and BIDS files unchanged.
 
 1.0.11
   - Removed the remaining notes that described this dataset as unpublished (source and code notes); the licence of the source permits redistribution
 
 1.0.10
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Source licence note: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.9
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
@@ -49,7 +49,7 @@
 
 1.0.6
   - Name changed to "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)" (was "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)"); README title updated to match
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - Moved the participant-code table out of code/.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
@@ -73,7 +73,7 @@
   - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (179 files, 4,270,033,253 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (179 files, 4,270,033,253 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (source notes).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.

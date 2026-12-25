@@ -1,7 +1,7 @@
 # Review packet: mendeley_h52s5bvb43
 
 - cid: mendeley:h52s5bvb43 | family: snirf | census format: snirf | device: Wearable/custom | licence: CC-BY-4.0 | census hours 10.62 | census participants 5
-- BIDS tree: <PATH_TO_DATA>/fnirs-bids-20261104/work/mendeley_h52s5bvb43/bids
+- BIDS tree: <PATH_TO_DATA>/mendeley_h52s5bvb43/bids
 - converter snapshot: <PATH_TO_DATA>/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
 - dataset config: none (template defaults)
 
