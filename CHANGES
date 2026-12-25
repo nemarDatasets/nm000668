@@ -3,6 +3,7 @@
 	- MEG sidecars: Manufacturer set to QuSpin as stated in the source record (upstream sidecars say Elekta).
 	- code/: the conversion script now reads a local download of the source release (SOURCE_DIR), since sourcedata/ is no longer in this repository.
 	- README: number of marked task blocks per run corrected (sub-03 ses-02 runs are shorter).
+	- derivatives/: quality-control report regenerated for the fNIRS files; a separate report added for the MEG files (neuralreport-meg/).
 	- README: MEG section added, omitted upstream files listed, and checksum evidence for the files held in earlier versions extended.
 
 1.0.17	2026-12-25
