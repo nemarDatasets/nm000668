@@ -1,10 +1,10 @@
 # Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
 
-Continuous-wave fNIRS recordings (fNIRS-only BIDS scope) from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during voluntary hand motor tasks in healthy adults (Tappayuthpijarn et al., *NeuroImage* 2026).
+Concurrent OPM-MEG and continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during voluntary hand motor tasks in healthy adults (Tappayuthpijarn et al., *NeuroImage* 2026).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121644-blue)](https://doi.org/10.1016/j.neuroimage.2025.121644)
 
-NEMAR BIDS-NIRS (BIDS 1.10.0, SNIRF) release containing the 20 converted fNIRS `.snirf` recordings (`5` participants across `10` sessions, `10.62 hours`) from Mendeley Data Version 1 (`10.17632/h52s5bvb43.1`, `CC-BY-4.0`). Concurrent OPM-MEG (`.fif`) and anatomical T1-weighted MRI (`*_T1w.nii.gz`) files are omitted from this fNIRS release and remain available at the cited Mendeley Data Version 1 record.
+NEMAR BIDS release (BIDS 1.10.0) of Mendeley Data Version 1 (`10.17632/h52s5bvb43.1`, `CC-BY-4.0`): 20 fNIRS recordings (`.snirf`, `10.62 hours`) and 20 concurrent OPM-MEG recordings (`.fif`, `10.97 hours`) from `5` participants across `10` sessions. The T1-weighted MRI volumes are not included; they remain available at the cited Mendeley Data record.
 
 ## Original description (repository metadata)
 
@@ -33,14 +33,25 @@ Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Voj
 ## At a glance
 
 - 5 participants (`10` sessions total); `20` SNIRF recordings (`10.62 hours` total; `10` `task-ball` runs and `10` `task-finger` runs); in-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (`15` sources, `9` detectors, `81` source-detector pairs = `162` channels; 14.95 Hz sampling rate, `14.9477 Hz` exact).
+- `20` OPM-MEG FIF recordings (`10.97 hours` total; one per fNIRS run): 2024 sessions have `38` magnetometer channels at 500 Hz; 2025 sessions have `48` or `54` magnetometer channels at 375 Hz, except `sub-03` `ses-02` at 750 Hz. Every MEG file also holds `3` auxiliary channels.
 
-## Contents of this BIDS release and omitted upstream modalities
+## Contents of this BIDS release and omitted upstream files
 
 - Recordings included: 20 of 20 fNIRS `.snirf` recordings across 5 participants (`10.618 h` total duration; 3 sessions each for two participants, 2 sessions for one participant, and 1 session each for two participants, with one `task-ball` and one `task-finger` run per session).
 - Tasks (`task-*` BIDS entities): `ball` (self-paced rubber ball squeezing) and `finger` (sequential thumb-to-finger opposition), each structured as 45 alternating 20 s task and 20 s rest blocks (`1,133` total events across the 20 `*_events.tsv` tables).
 - Signal type: raw continuous-wave light amplitude (`SNIRF dataType 1`, `162` channels per recording = `3,240` channel time series total; `channels.tsv` preserves upstream `V` units and channel status).
-- Omitted upstream modalities and files: the 20 concurrent OPM-MEG `.fif` recordings, the 5 T1-weighted anatomical MRI volumes, and the original source copies are not in the current version of this fNIRS release. All remain available at https://data.mendeley.com/datasets/h52s5bvb43/1 (`doi:10.17632/h52s5bvb43.1`).
-- Earlier versions: the 5 T1-weighted volumes exist only in earlier versions of this repository. They are byte-identical (SHA-256) to the files published under CC-BY-4.0 in Mendeley Data Version 1, whose record states: "For each participant, a defaced T1-weighted MRI is provided."
+- Omitted upstream files: the 5 T1-weighted MRI volumes, the 20 event tables that upstream places next to the MEG files, and the 10 `*_scans.tsv` tables that carry acquisition dates. All remain available at https://data.mendeley.com/datasets/h52s5bvb43/1 (`doi:10.17632/h52s5bvb43.1`).
+- Earlier versions: the 5 T1-weighted volumes, and copies of the 20 MEG files with their acquisition dates, exist in earlier versions of this repository. The SHA-256 of each of these 25 files equals the checksum published by Mendeley Data for Version 1 (CC-BY-4.0), whose record states: "For each participant, a defaced T1-weighted MRI is provided."
+
+## OPM-MEG recordings
+
+- Files: `sub-*/ses-*/meg/*_meg.fif`, with `*_meg.json`, `*_channels.tsv` and `*_coordsystem.json`. Upstream label `run-01` is written `run-1`, as for the fNIRS files.
+- The acquisition date was removed from the FIF headers. Nothing else in the files was changed, and every sample was compared with the upstream file and is identical.
+- Sensors (Mendeley Data record): March 2024 sessions used 18 QuSpin OPM sensors (16 dual-axis QZFM-Gen2, 2 triple-axis QZFM-Gen3); the 2025 sessions used the QuSpin Neuro-1 system with 18 triple-axis QZFM-Gen3 sensors. The record says some sensors served as references; the files do not mark which channels these are, so all are listed as magnetometers.
+- `Manufacturer` in `*_meg.json` is set to QuSpin, as stated in the source record; the upstream sidecars say "Elekta".
+- Sensor positions: the FIF files contain no digitised head points or fiducials.
+- Auxiliary channels: `stim1`-`stim3` (2024) or `AI 2`-`AI 4` (2025). The record describes them as a synchronisation channel from the fNIRS device, a trigger channel for the task command and a pressure channel, without saying which is which.
+- Events: no `*_events.tsv` is provided next to the MEG files. The `*_events.tsv` in `nirs/` are timed on the fNIRS clock and must not be applied to the MEG files directly; use the auxiliary channels to align the two.
 
 ## Participants and reconciliation with Tappayuthpijarn et al. (2026)
 
@@ -56,12 +67,13 @@ Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Voj
 
 ## Derivatives, code, and quality checks
 
-- `derivatives/neuralreport/`: 4-file automated signal quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) generated by `NeuralReport` across all 20 SNIRF files.
+- `derivatives/neuralreport/`: 4-file automated signal quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) generated by `NeuralReport` across all 20 SNIRF files. It does not cover the MEG files.
 - `derivatives/fnirs-montage/`: `fsaverage` montage projection derivative (35 text/JSON/TSV files).
-- `code/`: conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), paper-match audit (`code/paper_match/`), and channel/unit quality checks (`code/qc/`, 0 outlier recordings).
+- `code/`: fNIRS conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), paper-match audit (`code/paper_match/`), and channel/unit quality checks (`code/qc/`, 0 outlier recordings).
 
 ## Directory layout
 
 - `sub-<label>/ses-<label>/nirs/`: `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv` and `*_coordsystem.json`.
+- `sub-<label>/ses-<label>/meg/`: `*_meg.fif`, `*_meg.json`, `*_channels.tsv` and `*_coordsystem.json`.
 - Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-ball_events.json`, `task-finger_events.json`, `README`, `CHANGES`, `LICENSE`.
 - `derivatives/neuralreport/`, `derivatives/fnirs-montage/` and `code/` as described above.

@@ -22,7 +22,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/nemarDatasets/nm000668/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the fNIRS recordings of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -45,5 +45,5 @@
     "Slovenian Research and Innovation Agency, P2-0348",
     "Slovenian Research and Innovation Agency, N1-0283"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
