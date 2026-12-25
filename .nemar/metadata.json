@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "Continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling during voluntary hand motor tasks in healthy adults. Five participants (10 sessions, 20 recordings) performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks, with fNIRS probes placed over left sensorimotor cortex. This BIDS-NIRS release contains only the fNIRS data; the concurrent OPM-MEG and T1-weighted MRI remain in the original Mendeley Data deposit.",
-  "methods_description": "In-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm with 15 sources and 9 detectors (81 source-detector pairs, 162 channels) sampled at 14.9477 Hz. A custom helmet was aligned to the 10-20 site C3 over left sensorimotor cortex. Each run comprised 45 alternating 20 s task and 20 s rest blocks, with concurrent OPM-MEG acquired in the original study.",
+  "description": "Continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling in healthy adults. Five participants across ten sessions performed self-paced ball squeezing and sequential finger opposition, with fNIRS over left sensorimotor cortex. This BIDS-NIRS release contains 20 SNIRF recordings; the concurrent OPM-MEG and anatomical MRI data are omitted and remain available in the source Mendeley Data deposit.",
+  "methods_description": "In-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm with 15 sources and 9 detectors (81 source-detector pairs, 162 channels) sampled at about 14.95 Hz, placed in a custom helmet aligned to C3 over left sensorimotor cortex. Each run had 45 alternating 20 s task and 20 s rest blocks for ball squeezing and finger opposition. OPM-MEG was recorded concurrently.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -173,5 +173,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cfff19487e6f8470d745411d083e66ea29901885b04ace3d7b723e9c601964fe"
+  "source_hash": "cae6194c02adb56f5ccc65b549184879564b6fcdb17a2d93eceabbb35de4eb83"
 }
