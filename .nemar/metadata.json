@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "Continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling in healthy adults. Five participants (10 sessions, 20 runs) performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks, with probes placed over left sensorimotor cortex. This BIDS-NIRS release contains the fNIRS SNIRF data only. The concurrent OPM-MEG and T1-weighted MRI remain available in the original Mendeley Data deposit.",
-  "methods_description": "In-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm with 15 sources and 9 detectors (81 source-detector pairs, 162 channels) sampled at 14.9477 Hz. A custom helmet was aligned to 10-20 site C3 over left sensorimotor cortex. Each of two tasks (ball squeezing, finger opposition) consisted of 45 alternating 20 s task and rest blocks. OPM-MEG was recorded concurrently.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling in healthy adults. Hemodynamic responses were measured over left sensorimotor cortex during self-paced ball squeezing and sequential finger opposition. The release includes 20 SNIRF recordings from 5 participants across 10 sessions, converted to BIDS-NIRS. Concurrent OPM-MEG and T1-weighted MRI are omitted from this release.",
+  "methods_description": "In-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (15 sources, 9 detectors, 81 source-detector pairs, 162 channels, ~14.95 Hz) was recorded over left sensorimotor cortex using a custom helmet aligned to C3. Each session had one ball-squeezing run and one finger-opposition run, each with 45 alternating 20 s task and 20 s rest blocks. OPM-MEG was recorded concurrently.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,6 +92,9 @@
       "term": "motor task"
     },
     {
+      "term": "sensorimotor cortex"
+    },
+    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
@@ -100,9 +103,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -138,7 +138,7 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "German Research Foundation (Deutsche Forschungsgemeinschaft)",
+      "funder_name": "German Research Foundation",
       "award_number": "505063244"
     },
     {
@@ -173,5 +173,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7bc28849f81b7b3ea321c3d31e04d9ee3141460811188ff263898a8895ac424a"
+  "source_hash": "5f33205ed75a4ada90b719273bbf34de17584b9497b7f29ece6931b0ba74eba8"
 }
