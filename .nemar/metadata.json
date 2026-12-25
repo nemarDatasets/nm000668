@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset contains continuous-wave fNIRS recordings from an integrated OPM-MEG and fNIRS study of task-evoked neurovascular coupling in healthy adults. Hemodynamic responses were measured over left sensorimotor cortex during self-paced ball squeezing and sequential finger opposition. The release includes 20 SNIRF recordings from 5 participants across 10 sessions, converted to BIDS-NIRS. Concurrent OPM-MEG and T1-weighted MRI are omitted from this release.",
-  "methods_description": "In-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (15 sources, 9 detectors, 81 source-detector pairs, 162 channels, ~14.95 Hz) was recorded over left sensorimotor cortex using a custom helmet aligned to C3. Each session had one ball-squeezing run and one finger-opposition run, each with 45 alternating 20 s task and 20 s rest blocks. OPM-MEG was recorded concurrently.",
+  "description": "This dataset contains concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings used to evaluate task-evoked neurovascular coupling in healthy adults. Five participants (10 sessions) performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks. Hemodynamic responses were measured over left sensorimotor cortex alongside neural activity. The data are provided in BIDS format, with SNIRF fNIRS files and FIF OPM-MEG files.",
+  "methods_description": "fNIRS was recorded with an in-house fibre-coupled continuous-wave system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, ~14.95 Hz) placed over left sensorimotor cortex (C3) using a custom helmet. OPM-MEG was recorded with QuSpin sensors (18 sensors; QZFM-Gen2/Gen3 in 2024, Neuro-1 system in 2025) at 375-750 Hz. Each run consisted of 45 alternating 20 s task and 20 s rest blocks for ball squeezing or finger opposition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,19 +80,13 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
-    },
-    {
       "term": "OPM-MEG"
     },
     {
+      "term": "fNIRS"
+    },
+    {
       "term": "neurovascular coupling"
-    },
-    {
-      "term": "motor task"
-    },
-    {
-      "term": "sensorimotor cortex"
     },
     {
       "term": "Magnetoencephalography",
@@ -103,6 +97,12 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "hand motor task"
     }
   ],
   "related_identifiers": [
@@ -138,10 +138,6 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "German Research Foundation",
-      "award_number": "505063244"
-    },
-    {
       "funder_name": "National Science Centre Poland",
       "award_number": "2021/43/I/ST7/02900"
     },
@@ -152,17 +148,23 @@
     {
       "funder_name": "Slovenian Research and Innovation Agency",
       "award_number": "N1-0283"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "505063244"
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
+    "meg",
     "nirs"
   ],
   "sizes": [
-    "6.08 GB (190 files)"
+    "9.28 GB (210 files)"
   ],
   "formats": [
+    ".fif",
     ".html",
     ".json",
     ".md",
@@ -173,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5f33205ed75a4ada90b719273bbf34de17584b9497b7f29ece6931b0ba74eba8"
+  "source_hash": "9055d3d10e9556462cf208930989123f4984b82fad4b0f59dc322c8f5fc56999"
 }
