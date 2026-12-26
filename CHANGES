@@ -1,3 +1,6 @@
+1.0.19	2026-12-26
+	- Updated README to state the fixed placeholder MeasurementDate="1985-01-01" and MeasurementTime="00:00:00" across all 20 rebuilt SNIRF files (no original year or time retained).
+
 1.0.18	2026-12-25
 	- Added the 20 concurrent OPM-MEG recordings (*_meg.fif) with their sidecars, channel tables and coordinate-system files. The acquisition date was removed from the FIF headers; samples are unchanged.
 	- MEG sidecars: Manufacturer set to QuSpin as stated in the source record (upstream sidecars say Elekta).
