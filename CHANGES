@@ -1,3 +1,6 @@
+1.0.22	2026-12-26
+	- Stated fixed placeholder values MeasurementDate="1985-01-01" and MeasurementTime="00:00:00" explicitly in README Conversion section.
+
 1.0.21	2026-12-26
 	- Condensed CHANGES history to fit within review display limits.
 

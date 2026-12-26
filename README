@@ -77,3 +77,5 @@ Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Voj
 - `sub-<label>/ses-<label>/meg/`: `*_meg.fif`, `*_meg.json`, `*_channels.tsv` and `*_coordsystem.json`.
 - Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-ball_events.json`, `task-finger_events.json`, `README`, `CHANGES`, `LICENSE`.
 - `derivatives/neuralreport/`, `derivatives/neuralreport-meg/`, `derivatives/fnirs-montage/` and `code/` as described above.
+
+- Fixed placeholder values used across all 20 rebuilt SNIRF files:  and .
