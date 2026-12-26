@@ -1,3 +1,8 @@
+1.0.26	2026-12-26
+  - Added the Git inventory to README.md and distinguished current recordings from earlier SNIRF and FIF file versions.
+  - Clarified how the historical MRI checksums were compared with the Mendeley Data v1 manifest.
+  - Regenerated both NeuralReport summaries and documented the light-tier selection in README.md.
+
 1.0.25	2026-12-26
   - Restored individual entries for 1.0.0 through 1.0.11 using their Git commit dates.
 
