@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "Concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults, acquired to evaluate task-evoked neurovascular coupling during voluntary hand motor tasks. Participants performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks over 10 sessions. fNIRS covered the left sensorimotor cortex at 750 and 850 nm. The dataset is a BIDS conversion of the Mendeley Data release.",
-  "methods_description": "fNIRS was recorded with an in-house fibre-coupled continuous-wave system (15 sources, 9 detectors, 162 channels at 750 and 850 nm, ~14.95 Hz). OPM-MEG used QuSpin sensors (18 sensors; QZFM-Gen2/Gen3 in 2024 and the Neuro-1 system in 2025) at 375-750 Hz. Tasks were 45 alternating 20 s task and 20 s rest blocks of ball squeezing or thumb-to-finger opposition.",
+  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks. The tasks were self-paced ball squeezing and sequential finger opposition. The data were acquired to non-invasively evaluate task-evoked neurovascular coupling over left sensorimotor cortex by combining neural and hemodynamic measurements.",
+  "methods_description": "Five healthy participants completed 10 sessions. Each session had one ball-squeezing run and one finger-opposition run, with 45 alternating 20 s task and 20 s rest blocks. fNIRS used an in-house fibre-coupled continuous-wave system at 750 and 850 nm with 15 sources and 9 detectors (162 channels, about 15 Hz). OPM-MEG used QuSpin sensors (QZFM Gen2/Gen3 in 2024, Neuro-1 system in 2025) recorded at 375-750 Hz, with auxiliary channels for synchronisation with the fNIRS device.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -100,6 +100,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -172,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5e7d128f83c668d34ddb57f478e87f7e6ec1e8eaae135dd4382d5348f7758ddd"
+  "source_hash": "166b0cfb401c6b088276cab290bee0684fbef26486acaab1a9bd210607ff0f2c"
 }
