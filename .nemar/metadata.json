@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "Concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults (10 sessions) performing voluntary hand motor tasks. The tasks were self-paced ball squeezing and sequential finger opposition, in alternating task and rest blocks. The data support evaluation of task-evoked neurovascular coupling over left sensorimotor cortex and are released in BIDS format.",
-  "methods_description": "Neural activity was recorded with QuSpin OPM sensors (18 sensors; 2024 and 2025 sessions with different QZFM generations). Hemodynamics were recorded with an in-house fibre-coupled continuous-wave fNIRS system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, ~14.95 Hz). Each run used 45 alternating 20 s task and 20 s rest blocks.",
+  "description": "Concurrent optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults, acquired to evaluate task-evoked neurovascular coupling during voluntary hand motor tasks. Participants performed self-paced ball squeezing and sequential finger opposition in alternating 20 s task and rest blocks, with fNIRS covering left sensorimotor cortex. The release contains 20 fNIRS runs and 20 matching OPM-MEG runs across 10 sessions, in BIDS format.",
+  "methods_description": "In-house fibre-coupled continuous-wave fNIRS (750 and 850 nm; 15 sources, 9 detectors, 162 channels, about 14.95 Hz) was recorded together with OPM-MEG from QuSpin sensors (QZFM-Gen2/Gen3 in 2024; Neuro-1 system with 18 triple-axis QZFM-Gen3 sensors in 2025). Tasks were ball squeezing and thumb-to-finger opposition, designed as 45 alternating 20 s task and 20 s rest blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -89,9 +89,6 @@
       "term": "neurovascular coupling"
     },
     {
-      "term": "motor task"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
@@ -100,6 +97,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor task"
     },
     {
       "term": "sensorimotor cortex"
@@ -175,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9705731ff057de82d7d5313611912adaa3381ed03dd6096e1b9dbb843e0fa6b3"
+  "source_hash": "80800c706ec502caff67922bb6b06bb2ac4b4f26c43e43b2fdce02aa67315a10"
 }
