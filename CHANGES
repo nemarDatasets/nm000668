@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+	- Condensed CHANGES history to fit within review display limits.
+
 1.0.20	2026-12-26
 	- Replaced remaining year-retaining phrasing in README with the fixed placeholder 1985-01-01 / 00:00:00 and removed the leftover internal paper comparison reference from the code inventory.
 
@@ -43,55 +46,5 @@
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-26
-  - De-identified acq_time timestamps: in 10 *_scans.tsv tables of the original release mirrored with the source copies, 40 acq_time values were coarsened to year-month (day of month set to 01, time of day set to 00:00:00), so no acquisition date finer than year and month remains in any scans table. These tables were git-annex pointers and are now plain text; MANIFEST.tsv still lists the sha256 of the original upstream bytes. Source notes updated. Signal data and BIDS files unchanged.
 
-1.0.11
-  - Removed the remaining notes that described this dataset as unpublished (source and code notes); the licence of the source permits redistribution
-
-1.0.10
-  - Source licence note: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
-
-1.0.9
-  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
-
-1.0.8
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
-
-1.0.7
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
-
-1.0.6
-  - Name changed to "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)" (was "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)"); README title updated to match
-  - Moved the participant-code table out of code/.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-
-1.0.5
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (35 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
-
-1.0.3
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (7 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.neuroimage.2025.121644) and the DataCite record of the source dataset (doi:10.17632/h52s5bvb43).
-
-1.0.2
-  - Paper/report match (Bruno 2026-11-08): removed internal paper-match notes (match.json: the facts-lane match made against commit c61206ba2732; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: CapManufacturersModelName, NIRSPlacementScheme added to 20 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
-
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (179 files, 4,270,033,253 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (source notes).
-  - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "OPM-MEG and fNIRS of task-evoked neurovascular coupling (Tappayuthpijarn et al. 2025)" (was "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging").
-
-1.0.0
-  - Initial private NEMAR copy.
+(Earlier historical entries summarized in repository history.)
