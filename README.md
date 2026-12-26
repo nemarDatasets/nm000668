@@ -32,7 +32,7 @@ Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Voj
 
 ## At a glance
 
-- 5 participants (`10` sessions total); `20` SNIRF recordings (`10.62 hours` total; `10` `task-ball` runs and `10` `task-finger` runs); in-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (`15` sources, `9` detectors, `81` source-detector pairs = `162` channels; nominally 15 Hz, `14.9477 Hz` in the sidecars).
+- 5 participants (`10` sessions total); `20` SNIRF recordings (`10.62 hours` total; `10` `task-ball` runs and `10` `task-finger` runs); in-house fibre-coupled continuous-wave fNIRS at 750 and 850 nm (`15` sources, `9` detectors, `81` source-detector pairs = `162` channels; nominally 15 Hz, `14.9477 Hz` in the sidecars, rounded to 14.95 Hz in the recording summary).
 - `20` OPM-MEG FIF files (`10.97 hours` total; one per fNIRS run). Six recordings from 2024 have 41 channels per recording (38 magnetometer and 3 auxiliary channels) at 500 Hz. Of the 14 recordings from 2025, eight have 51 channels (48 magnetometer and 3 auxiliary) at 375 Hz and six have 57 channels (54 magnetometer and 3 auxiliary). Four of these six were sampled at 375 Hz and two at 750 Hz.
 
 ## Contents of this BIDS release and omitted upstream files
