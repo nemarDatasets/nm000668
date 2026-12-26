@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks, self-paced ball squeezing and sequential finger opposition. It was acquired to non-invasively evaluate task-evoked neurovascular coupling over left sensorimotor cortex. The BIDS release includes 20 fNIRS runs and 20 concurrent OPM-MEG runs across 10 sessions.",
-  "methods_description": "Neural activity was recorded with QuSpin OPM-MEG systems (18 sensors; 500, 375 or 750 Hz). Hemodynamic responses were recorded simultaneously with an in-house fibre-coupled continuous-wave fNIRS system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, about 15 Hz). The paradigm used 45 alternating 20 s task and 20 s rest blocks for ball squeezing and finger opposition.",
+  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks, self-paced ball squeezing and sequential finger opposition. It was acquired to non-invasively evaluate task-evoked neurovascular coupling over left sensorimotor cortex by combining neural and hemodynamic measures. The BIDS release comprises 20 fNIRS runs and 20 concurrent OPM-MEG runs across 10 sessions.",
+  "methods_description": "Neural activity was recorded with QuSpin OPM-MEG (18 sensors; QZFM-Gen2/Gen3 in 2024, Neuro-1 system in 2025). Hemodynamics were recorded with an in-house fibre-coupled continuous-wave fNIRS system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, ~15 Hz). Participants performed 45 alternating 20 s task and 20 s rest blocks of ball squeezing or finger opposition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -100,9 +100,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "multimodal imaging"
     }
   ],
   "related_identifiers": [
@@ -175,5 +172,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1868bdaf181627fdabd650c1dd0490c7b973da7446d0c47852970bb8fcdb1765"
+  "source_hash": "834ae4951fc2bacc1a5d0a32fd1e5f94fadf0713f517bf0444677c4935f296a1"
 }
