@@ -1,3 +1,6 @@
+1.0.25	2026-12-26
+  - Restored individual entries for 1.0.0 through 1.0.11 using their Git commit dates.
+
 1.0.24	2026-12-26
   - Added the rounded fNIRS sampling rate alongside the nominal rate and sidecar precision in the README. Standardized release entry indentation.
 
@@ -59,4 +62,38 @@
 1.0.12	2026-11-26
   - Reduced the precision of acquisition dates in the scan tables.
 
-Earlier releases from 1.0.0 through 1.0.11 are documented in the repository history.
+1.0.11	2026-11-19
+  - Aligned source and code notes with the licence.
+
+1.0.10	2026-11-18
+  - Clarified source licensing.
+
+1.0.9	2026-11-18
+  - Added CC BY 4.0 licence text.
+
+1.0.8	2026-11-18
+  - Updated README and conversion descriptions.
+
+1.0.7	2026-11-17
+  - Corrected source inventory wording.
+
+1.0.6	2026-11-14
+  - Updated title and conversion references.
+
+1.0.5	2026-11-13
+  - Revised paper citation notes.
+
+1.0.4	2026-11-11
+  - Added the fsaverage montage derivative.
+
+1.0.3	2026-11-10
+  - Added funding information.
+
+1.0.2	2026-11-09
+  - Added ethics and optode placement metadata.
+
+1.0.1	2026-11-05
+  - Added source files, conversion code and quality checks.
+
+1.0.0	2026-11-05
+  - Initial NEMAR deposit.
