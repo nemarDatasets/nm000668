@@ -19,7 +19,17 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Index the extracted Mendeley v1 BIDS tree without storing a participant map.
+from pathlib import Path
+root = Path(src)
+paths = sorted(root.glob('sub-*/ses-*/nirs/*_nirs.snirf'))
+if len(paths) != 20 or not (root / 'participants.tsv').is_file():
+    sys.exit('Set SOURCE_DIR to the extracted BIDS root with 20 SNIRF runs and participants.tsv')
+meas = {
+    'recordings': [{'format': 'snirf', 'path': str(p.relative_to(root))} for p in paths],
+    'participants': [{'path': 'participants.tsv'}],
+    'exts': {'snirf': len(paths)},
+}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

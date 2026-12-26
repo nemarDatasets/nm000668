@@ -4,7 +4,7 @@
 * write_snirf(rec, path, subject_id, date): a SNIRF 1.1 file from a Recording (Homer .nirs, NIRx, tables).
 * sanitized_copy(src, dst, subject_id): near-native path for SNIRF sources: copies every group/dataset of the source
   byte-for-byte except /nirs*/metaDataTags, whose identifying tags are rewritten (SubjectID -> BIDS label,
-  MeasurementDate -> YYYY-MM-01, free-text tags outside an allow-list dropped). Returns the list of edits.
+  fixed date and time, free-text tags outside an allow-list dropped). Returns the list of edits.
 """
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ STR = h5py.string_dtype('utf-8')
 # metaDataTags we keep verbatim (technical, not identifying); every other tag is dropped and logged as a count.
 # UnixTime is a full timestamp (date included) and is dropped like every other unlisted tag.
 KEEP_TAGS = {'LengthUnit', 'TimeUnit', 'FrequencyUnit', 'ManufacturerName', 'Model', 'SoftwareVersion',
-             'MeasurementTime', 'MNE_coordFrame'}
+             'MNE_coordFrame'}
 DATE_RX = re.compile(r'^\s*(\d{4})-(\d{2})-(\d{2})')
 
 
@@ -254,7 +254,7 @@ def sanitized_copy(src, dst, subject_id: str, length_unit: str | None = None, fo
                 _wstr(md, 'SubjectID', subject_id)
                 edits['subject_id'] += 1
                 old = _s(tags['MeasurementDate']) if tags and 'MeasurementDate' in tags else ''
-                new = deidentify_date(old)
+                new = '1985-01-01'
                 if new != old:
                     edits['date'] += 1
                 _wstr(md, 'MeasurementDate', new)
@@ -276,7 +276,7 @@ def sanitized_copy(src, dst, subject_id: str, length_unit: str | None = None, fo
                                          'dataset config only with evidence)')
                     _wstr(md, 'LengthUnit', length_unit or 'mm')
                     edits['added_LengthUnit'] = edits.get('added_LengthUnit', 0) + 1
-                for req, val in (('MeasurementTime', 'unknown'), ('TimeUnit', 's'), ('FrequencyUnit', 'Hz')):
+                for req, val in (('MeasurementTime', '00:00:00'), ('TimeUnit', 's'), ('FrequencyUnit', 'Hz')):
                     if req not in md:
                         _wstr(md, req, val)
                         edits.setdefault('added_' + req, 0)

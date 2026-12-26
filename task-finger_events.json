@@ -8,9 +8,20 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Block indicated by the fNIRS marker.",
+    "Levels": {
+      "task": "Perform the motor task named in the filename.",
+      "rest": "Rest between motor blocks."
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Marker code on the fNIRS clock.",
+    "Levels": {
+      "1": "Rest",
+      "2": "Motor task"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based onset sample in the fNIRS recording."
   }
 }

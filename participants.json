@@ -1,21 +1,21 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label shared across tasks, sessions and modalities."
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Age in years as reported in the source participant table.",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex as given in the source"
+    "Description": "Sex as reported in the source participant table."
   },
   "hand": {
-    "Description": "hand as given in the source per-subject table or folder layout"
+    "Description": "Handedness as reported in the source participant table."
   },
   "weight": {
-    "Description": "weight as given in the source per-subject table or folder layout"
+    "Description": "Weight as reported in the source participant table."
   },
   "height": {
-    "Description": "height as given in the source per-subject table or folder layout"
+    "Description": "Height as reported in the source participant table."
   }
 }
