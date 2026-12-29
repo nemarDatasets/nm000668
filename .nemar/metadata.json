@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset contains simultaneously recorded optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS data from five healthy adults performing right-hand motor tasks, self-paced ball squeezing and sequential finger opposition. It was acquired to evaluate task-evoked neurovascular coupling by combining neural and hemodynamic measurements over left sensorimotor cortex. The BIDS release includes 20 fNIRS runs and 20 concurrent OPM-MEG runs across 10 sessions.",
-  "methods_description": "Neural activity was recorded with QuSpin OPM sensors (18 sensors; 2024 sessions at 500 Hz or 375 Hz, 2025 sessions with the Neuro-1 system). Hemodynamics were recorded with an in-house fibre-coupled continuous-wave fNIRS system at 750 and 850 nm (15 sources, 9 detectors, 162 channels, ~14.95 Hz). Tasks followed a block design of alternating 20 s task and 20 s rest periods, up to 45 blocks per run.",
+  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks, self-paced ball squeezing and sequential finger opposition. It was acquired to non-invasively evaluate task-evoked neurovascular coupling over left sensorimotor cortex. The release comprises 20 fNIRS runs (SNIRF) and 20 concurrent OPM-MEG runs (FIF) across 10 sessions, organized in BIDS.",
+  "methods_description": "OPM-MEG was recorded with QuSpin sensors (18 sensors; QZFM-Gen2/Gen3 in 2024 and the Neuro-1 system in 2025) at 375-750 Hz. Continuous-wave fNIRS used an in-house fibre-coupled system at 750 and 850 nm with 15 sources and 9 detectors (162 channels, about 15 Hz). Tasks followed a block design of alternating 20 s task and 20 s rest periods, with up to 45 blocks per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,13 +94,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "motor task"
     },
     {
       "term": "sensorimotor cortex"
-    },
-    {
-      "term": "multimodal imaging"
     }
   ],
   "related_identifiers": [
@@ -136,7 +138,7 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "funder_name": "German Research Foundation (Deutsche Forschungsgemeinschaft)",
       "award_number": "505063244"
     },
     {
@@ -159,7 +161,7 @@
     "nirs"
   ],
   "sizes": [
-    "9.98 GB (230 files)"
+    "3.91 GB (41 files)"
   ],
   "formats": [
     ".fif",
@@ -173,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e83589bd9d50c08b92686f5ff3c4f2dabb4d7383cd45ca2eab164592980d02bb"
+  "source_hash": "086910679436a7d794b29537e1a7c264fd00a3163f748292264bafb1766c8397"
 }
