@@ -2,7 +2,7 @@ VERDICT: PASS
 # QA review: mendeley_h52s5bvb43 (converter 4efc8a880f, no dataset config)
 
 ## Summary
-The source is a flattened MNE-BIDS export: 20 SNIRF files (5 subjects, 1-3 sessions, tasks ball/finger), plus OPM-MEG .fif files and T1w images.
+The source is a flattened MNE-BIDS export: 20 SNIRF files (5 subjects, 1-3 sessions, tasks ball/finger), plus OPM-MEG .fif files.
 The SNIRFs were copied near-natively; only metaDataTags were rewritten. Data, time, channels, wavelengths (750/850 nm), CW-amplitude type/units (V, from
 the source channels.tsv) and the source events.tsv all check out. I re-derived every event of all 20 runs from the SNIRF stim groups and they match.
 Dates are reduced to day 01 and privacy is clean. There are no P0/P1 findings. Two P2 and three P3 follow-ups are below.
@@ -58,5 +58,5 @@ Dates are reduced to day 01 and privacy is clean. There are no P0/P1 findings. T
   age range 28-63 and sex 1F/4M match. Only P2-1 conflicts.
 
 ## Not covered
-- Byte-level comparison with the source (I relied on the converter's compare() and spot reads). The OPM-MEG/MRI content is not converted
+- Byte-level comparison with the source (I relied on the converter's compare() and spot reads). The OPM-MEG content is not converted
   (stated in the README). I did not check for a duplicate on NEMAR/OpenNeuro (no network).

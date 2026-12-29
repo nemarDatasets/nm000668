@@ -1,10 +1,10 @@
 # Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
 
-This release contains raw OPM-MEG and continuous-wave fNIRS recordings made simultaneously while five healthy adults performed right-hand motor tasks. It omits the structural MRI scans, acquisition logs and MEG event tables.
+This release contains raw OPM-MEG and continuous-wave fNIRS recordings made simultaneously while five healthy adults performed right-hand motor tasks. Head scans are not part of this copy.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121644-blue)](https://doi.org/10.1016/j.neuroimage.2025.121644)
 
-NEMAR BIDS release (BIDS 1.10.0) of Mendeley Data Version 1 (`10.17632/h52s5bvb43.1`, `CC-BY-4.0`): 40 recordings in total, made of 20 fNIRS runs (`.snirf`, `10.62 hours`) and the 20 concurrent OPM-MEG runs (`.fif`, `10.97 hours`), from `5` participants across `10` sessions. The T1-weighted MRI volumes are not included; they remain available at the cited Mendeley Data record.
+NEMAR BIDS release (BIDS 1.10.0) of Mendeley Data Version 1 (`10.17632/h52s5bvb43.1`, `CC-BY-4.0`): 40 recordings in total, made of 20 fNIRS runs (`.snirf`, `10.62 hours`) and the 20 concurrent OPM-MEG runs (`.fif`, `10.97 hours`), from `5` participants across `10` sessions.
 
 ## File inventory
 
@@ -46,20 +46,7 @@ Tappayuthpijarn, Pichaya, Wojtkiewicz, Stanislaw, Sawosz, Piotr, Jazbinšek, Voj
 - Recordings included: 20 of 20 OPM-MEG FIF recordings and 20 of 20 fNIRS `.snirf` recordings across 5 participants (10.618 h of fNIRS and 10.967 h of MEG in total; 3 sessions each for two participants, 2 sessions for one participant, and 1 session each for two participants, with one `task-ball` and one `task-finger` run per session).
 - Tasks (`task-*` BIDS entities): `ball` (self-paced rubber ball squeezing) and `finger` (sequential thumb-to-finger opposition), designed as 45 alternating 20 s task and 20 s rest blocks; the event tables mark 42 to 45 task blocks per run, except the shorter `sub-03` `ses-02` runs (28 for `ball`, 29 for `finger`). Rest onsets are marked only in the 2024 sessions (`1,133` total events across the 20 `*_events.tsv` tables).
 - Signal type: raw continuous-wave light amplitude (`SNIRF dataType 1`, `162` channels per recording = `3,240` channel time series total; `channels.tsv` preserves upstream `V` units and channel status).
-- Omitted upstream files: the 5 T1-weighted MRI volumes, the 20 MEG event tables and their 20 JSON sidecars, and the 10 `*_scans.tsv` tables that carry acquisition dates. All remain available at https://data.mendeley.com/datasets/h52s5bvb43/1 (`doi:10.17632/h52s5bvb43.1`).
-- Earlier commits contain the 5 T1-weighted volumes and 20 original MEG files with acquisition dates. The SHA-256 of each of these 25 files equals the checksum published by Mendeley Data for Version 1 (CC-BY-4.0), whose record states: "For each participant, a defaced T1-weighted MRI is provided."
-
-### Historical MRI provenance
-
-The source authors describe the T1-weighted images as defaced in the [Mendeley v1 record](https://data.mendeley.com/datasets/h52s5bvb43/1). Its [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/) permits copying and redistribution with attribution. The five SHA-256 digests below come from the Git annex keys for all historical T1-weighted images. They match the complete set of SHA-256 checksums for the five T1-weighted files in the Mendeley v1 file manifest. This establishes file identity. The defacing statement comes from the authors.
-
-```text
-5f5cd1ded485fe1308d506101d3dec3ef9f5fd2afb33b8a77a26ca10c52a9fe0
-609528d459578e08b891d36a33b5a406322538bffa8499491cc76645c5006167
-84d65eac9877f006f24d7b9ca80f8c8ee31448bfe04c6e30c730427c8c74ded8
-c17286b2ed56c6c882a65e49b3e0cb3d2de1c516765494b03705de6294badc58
-fa0f6f9dedecdec492c07e942fd1640e972db2ce237d648ffd0b7032195d71b3
-```
+- Not included: the 20 MEG event tables with their JSON sidecars, and the 10 `*_scans.tsv` tables.
 
 ## OPM-MEG recordings
 

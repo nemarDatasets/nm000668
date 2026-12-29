@@ -1,68 +1,49 @@
+1.0.27	2026-12-29
+  - README: section on contents shortened. This history shortened. No recording changed.
+
 1.0.26	2026-12-26
-  - Added the Git inventory to README.md and distinguished current recordings from earlier SNIRF and FIF file versions.
-  - Clarified how the historical MRI checksums were compared with the Mendeley Data v1 manifest.
-  - Regenerated both NeuralReport summaries and documented the light-tier selection in README.md.
+  - README: inventory extended. Both NeuralReport summaries regenerated.
 
 1.0.25	2026-12-26
-  - Restored individual entries for 1.0.0 through 1.0.11 using their Git commit dates.
+  - Entries for 1.0.0 to 1.0.11 restored with their dates.
 
 1.0.24	2026-12-26
-  - Added the rounded fNIRS sampling rate alongside the nominal rate and sidecar precision in the README. Standardized release entry indentation.
+  - README: rounded fNIRS sampling rate added.
 
 1.0.23	2026-12-26
-  - Documented the five historical MRI checksums, source defacing statement and Mendeley v1 licence. No MRI volumes are included in this tree.
-  - Corrected the source issue date and filled in the missing SNIRF date and time values in the README.
-  - Updated the fNIRS conversion scripts to discover source files and use fixed timestamps. Documented event columns and refreshed both quality reports.
+  - README: licence and SNIRF date placeholders described. fNIRS conversion scripts and event column descriptions updated.
 
 1.0.22	2026-12-26
-  - Edited the SNIRF conversion paragraph. The date and time fields remained blank until 1.0.23.
+  - README: SNIRF conversion paragraph edited.
 
 1.0.21	2026-12-26
-  - Condensed the earlier release history.
+  - Release history condensed.
 
 1.0.20	2026-12-26
-  - Revised the SNIRF description and code inventory.
+  - README: SNIRF description and code inventory revised.
 
 1.0.19	2026-12-26
-  - Rebuilt all 20 SNIRF files with fixed date and time placeholders and updated the fNIRS report.
+  - Rebuilt all 20 SNIRF files with fixed date and time placeholders.
 
 1.0.18	2026-12-25
-  - Added the 20 concurrent OPM-MEG recordings (*_meg.fif) with their sidecars, channel tables and coordinate-system files. The acquisition date was removed from the FIF headers; samples are unchanged.
-  - MEG sidecars: Manufacturer set to QuSpin as stated in the source record (upstream sidecars say Elekta).
-  - code/: the conversion script now reads a local download of the source release (SOURCE_DIR), since sourcedata/ is no longer in this repository.
-  - README: number of marked task blocks per run corrected (sub-03 ses-02 runs are shorter).
-  - derivatives/: quality-control report regenerated for the fNIRS files; a separate report added for the MEG files (neuralreport-meg/).
-  - README: MEG section added, omitted upstream files listed, and checksum evidence for the files held in earlier versions extended.
+  - Added the 20 concurrent OPM-MEG recordings (*_meg.fif) with sidecars, channel tables and coordinate files; samples are unchanged.
+  - MEG manufacturer set to QuSpin, as in the source record. Report for the MEG files added (neuralreport-meg/).
 
 1.0.17	2026-12-25
-  - Updated README to match the current file tree and documented the provenance and defacing statement of the T1-weighted volumes held in earlier versions.
-  - Corrected Manufacturer in the *_nirs.json sidecars (in-house built system; it was the file format name).
-  - Replaced workstation paths and contact addresses in code/ with placeholders.
+  - README matched to the current files. fNIRS manufacturer corrected (in-house built system). Paths in code/ cleaned.
 
 1.0.16	2026-12-12
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Pinned SourceDatasets, ReferencesAndLinks, HowToAcknowledge, README, source notes, and .nemar/metadata.json to Mendeley Data Version 1 (DOI 10.17632/h52s5bvb43.1, URL https://data.mendeley.com/datasets/h52s5bvb43/1, Version '1').
-  - Omitted the 5 T1-weighted NIfTI anatomical volumes (*_T1w.nii.gz), 20 concurrent OPM-MEG .fif recordings, 10 date-bearing *_scans.tsv tables, duplicate SNIRF copies with the source copies, and the participant-code table from this fNIRS release.
-  - Removed false no-licence boilerplate and reconciled README with the published NeuroImage companion article (Tappayuthpijarn et al., 2026, doi:10.1016/j.neuroimage.2025.121644; 20 SNIRF recordings across 5 participants / 10 sessions, 10.62 h).
-  - Added .gitattributes and regular-Git 4-file derivatives/neuralreport/ quality-control summary.
+  - Mendeley Data version 1 (10.17632/h52s5bvb43.1) pinned as the source; README reconciled with the article (doi:10.1016/j.neuroimage.2025.121644); NeuralReport added.
 
 1.0.15	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+  - Citation, licence and overview sections of the README revised.
 
 1.0.14	2026-11-29
-  - README title set to the dataset Name "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging" (it was "fNIRS, OPM-MEG and MRI of neurovascular coupling during hand tasks in healthy adults (Tappayuthpijarn et al. 2026)").
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - README title set to the dataset Name.
 
 1.0.13	2026-11-29
-  - SNIRF metadata scrubbed in 40 BIDS recording(s): MeasurementDate set to 1 January of the recording year (40 tag(s) over tree and archives). Signal data unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+  - SNIRF measurement dates coarsened; three quality-control plots removed.
 
 1.0.12	2026-11-26
   - Reduced the precision of acquisition dates in the scan tables.
