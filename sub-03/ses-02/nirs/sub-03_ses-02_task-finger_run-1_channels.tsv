@@ -71,7 +71,7 @@ S7_D6 750	NIRSCWAMPLITUDE	S7	D6	750.0	V	good	n/a
 S7_D6 850	NIRSCWAMPLITUDE	S7	D6	850.0	V	good	n/a
 S7_D8 750	NIRSCWAMPLITUDE	S7	D8	750.0	V	good	n/a
 S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	V	good	n/a
-S7_D9 750	NIRSCWAMPLITUDE	S7	D9	750.0	V	good	n/a
+S7_D9 750	NIRSCWAMPLITUDE	S7	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S7_D9 850	NIRSCWAMPLITUDE	S7	D9	850.0	V	good	n/a
 S8_D2 750	NIRSCWAMPLITUDE	S8	D2	750.0	V	good	n/a
 S8_D2 850	NIRSCWAMPLITUDE	S8	D2	850.0	V	good	n/a
@@ -81,8 +81,8 @@ S8_D5 750	NIRSCWAMPLITUDE	S8	D5	750.0	V	good	n/a
 S8_D5 850	NIRSCWAMPLITUDE	S8	D5	850.0	V	good	n/a
 S8_D6 750	NIRSCWAMPLITUDE	S8	D6	750.0	V	good	n/a
 S8_D6 850	NIRSCWAMPLITUDE	S8	D6	850.0	V	good	n/a
-S8_D9 750	NIRSCWAMPLITUDE	S8	D9	750.0	V	good	n/a
-S8_D9 850	NIRSCWAMPLITUDE	S8	D9	850.0	V	good	n/a
+S8_D9 750	NIRSCWAMPLITUDE	S8	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S8_D9 850	NIRSCWAMPLITUDE	S8	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S9_D1 750	NIRSCWAMPLITUDE	S9	D1	750.0	V	good	n/a
 S9_D1 850	NIRSCWAMPLITUDE	S9	D1	850.0	V	good	n/a
 S9_D4 750	NIRSCWAMPLITUDE	S9	D4	750.0	V	good	n/a
@@ -107,8 +107,8 @@ S10_D7 750	NIRSCWAMPLITUDE	S10	D7	750.0	V	good	n/a
 S10_D7 850	NIRSCWAMPLITUDE	S10	D7	850.0	V	good	n/a
 S10_D8 750	NIRSCWAMPLITUDE	S10	D8	750.0	V	good	n/a
 S10_D8 850	NIRSCWAMPLITUDE	S10	D8	850.0	V	good	n/a
-S10_D9 750	NIRSCWAMPLITUDE	S10	D9	750.0	V	good	n/a
-S10_D9 850	NIRSCWAMPLITUDE	S10	D9	850.0	V	good	n/a
+S10_D9 750	NIRSCWAMPLITUDE	S10	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S10_D9 850	NIRSCWAMPLITUDE	S10	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S11_D2 750	NIRSCWAMPLITUDE	S11	D2	750.0	V	good	n/a
 S11_D2 850	NIRSCWAMPLITUDE	S11	D2	850.0	V	good	n/a
 S11_D3 750	NIRSCWAMPLITUDE	S11	D3	750.0	V	good	n/a
@@ -123,8 +123,8 @@ S11_D7 750	NIRSCWAMPLITUDE	S11	D7	750.0	V	good	n/a
 S11_D7 850	NIRSCWAMPLITUDE	S11	D7	850.0	V	good	n/a
 S11_D8 750	NIRSCWAMPLITUDE	S11	D8	750.0	V	good	n/a
 S11_D8 850	NIRSCWAMPLITUDE	S11	D8	850.0	V	good	n/a
-S11_D9 750	NIRSCWAMPLITUDE	S11	D9	750.0	V	good	n/a
-S11_D9 850	NIRSCWAMPLITUDE	S11	D9	850.0	V	good	n/a
+S11_D9 750	NIRSCWAMPLITUDE	S11	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S11_D9 850	NIRSCWAMPLITUDE	S11	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S12_D3 750	NIRSCWAMPLITUDE	S12	D3	750.0	V	good	n/a
 S12_D3 850	NIRSCWAMPLITUDE	S12	D3	850.0	V	good	n/a
 S12_D5 750	NIRSCWAMPLITUDE	S12	D5	750.0	V	good	n/a
@@ -133,8 +133,8 @@ S12_D6 750	NIRSCWAMPLITUDE	S12	D6	750.0	V	good	n/a
 S12_D6 850	NIRSCWAMPLITUDE	S12	D6	850.0	V	good	n/a
 S12_D8 750	NIRSCWAMPLITUDE	S12	D8	750.0	V	good	n/a
 S12_D8 850	NIRSCWAMPLITUDE	S12	D8	850.0	V	good	n/a
-S12_D9 750	NIRSCWAMPLITUDE	S12	D9	750.0	V	good	n/a
-S12_D9 850	NIRSCWAMPLITUDE	S12	D9	850.0	V	good	n/a
+S12_D9 750	NIRSCWAMPLITUDE	S12	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S12_D9 850	NIRSCWAMPLITUDE	S12	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S13_D4 750	NIRSCWAMPLITUDE	S13	D4	750.0	V	good	n/a
 S13_D4 850	NIRSCWAMPLITUDE	S13	D4	850.0	V	good	n/a
 S13_D7 750	NIRSCWAMPLITUDE	S13	D7	750.0	V	good	n/a
@@ -149,8 +149,8 @@ S14_D7 750	NIRSCWAMPLITUDE	S14	D7	750.0	V	good	n/a
 S14_D7 850	NIRSCWAMPLITUDE	S14	D7	850.0	V	good	n/a
 S14_D8 750	NIRSCWAMPLITUDE	S14	D8	750.0	V	good	n/a
 S14_D8 850	NIRSCWAMPLITUDE	S14	D8	850.0	V	good	n/a
-S14_D9 750	NIRSCWAMPLITUDE	S14	D9	750.0	V	good	n/a
-S14_D9 850	NIRSCWAMPLITUDE	S14	D9	850.0	V	good	n/a
+S14_D9 750	NIRSCWAMPLITUDE	S14	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S14_D9 850	NIRSCWAMPLITUDE	S14	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S15_D5 750	NIRSCWAMPLITUDE	S15	D5	750.0	V	good	n/a
 S15_D5 850	NIRSCWAMPLITUDE	S15	D5	850.0	V	good	n/a
 S15_D6 750	NIRSCWAMPLITUDE	S15	D6	750.0	V	good	n/a
@@ -159,5 +159,5 @@ S15_D7 750	NIRSCWAMPLITUDE	S15	D7	750.0	V	good	n/a
 S15_D7 850	NIRSCWAMPLITUDE	S15	D7	850.0	V	good	n/a
 S15_D8 750	NIRSCWAMPLITUDE	S15	D8	750.0	V	good	n/a
 S15_D8 850	NIRSCWAMPLITUDE	S15	D8	850.0	V	good	n/a
-S15_D9 750	NIRSCWAMPLITUDE	S15	D9	750.0	V	good	n/a
-S15_D9 850	NIRSCWAMPLITUDE	S15	D9	850.0	V	good	n/a
+S15_D9 750	NIRSCWAMPLITUDE	S15	D9	750.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S15_D9 850	NIRSCWAMPLITUDE	S15	D9	850.0	V	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat

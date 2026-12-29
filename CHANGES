@@ -1,4 +1,5 @@
 1.0.27	2026-12-29
+  - Marked 31 fNIRS channels in 5 recordings with too little light as bad, with the reason in the channel tables; README gives the count.
   - README: section on contents shortened. This history shortened. No recording changed.
 
 1.0.26	2026-12-26
