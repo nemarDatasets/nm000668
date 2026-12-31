@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging",
-  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks. The tasks were self-paced ball squeezing and sequential finger opposition, recorded over left sensorimotor cortex across multiple sessions. It was acquired to non-invasively evaluate task-evoked neurovascular coupling by combining neural and hemodynamic measurements.",
-  "methods_description": "Fibre-coupled continuous-wave fNIRS (750 and 850 nm; 15 sources, 9 detectors, 162 channels, ~14.95 Hz) was recorded simultaneously with OPM-MEG (QuSpin sensors; 2024 sessions with 18 QZFM Gen2/Gen3 sensors, 2025 sessions with the Neuro-1 system) at 375-750 Hz. Tasks used 45 alternating 20 s task and 20 s rest blocks.",
+  "description": "This dataset contains simultaneous optically pumped magnetometer MEG (OPM-MEG) and continuous-wave fNIRS recordings from five healthy adults performing right-hand motor tasks. The tasks were self-paced ball squeezing and sequential finger opposition, recorded over left sensorimotor cortex across 10 sessions. It was acquired to non-invasively evaluate task-evoked neurovascular coupling by combining neural and hemodynamic measurements.",
+  "methods_description": "Fibre-coupled continuous-wave fNIRS (750 and 850 nm, 15 sources, 9 detectors, 162 channels, ~14.95 Hz) was recorded simultaneously with OPM-MEG using QuSpin sensors (QZFM-Gen2/Gen3; 2025 sessions used the Neuro-1 system). Tasks followed a block design of alternating 20 s task and 20 s rest, with up to 45 blocks per run. Data are provided in BIDS format as SNIRF (fNIRS) and FIF (MEG) files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -89,9 +89,6 @@
       "term": "neurovascular coupling"
     },
     {
-      "term": "motor task"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
@@ -102,7 +99,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "multimodal imaging"
+      "term": "motor task"
+    },
+    {
+      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -138,7 +138,7 @@
       "funder_name": "Deutsche Forschungsgemeinschaft"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "funder_name": "German Research Foundation",
       "award_number": "505063244"
     },
     {
@@ -175,5 +175,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ea28c19547a3018748947a0908565da8abe480875b83a0c51c9f1299e5f12b14"
+  "source_hash": "f312d1b0f7a8fac25655bfb39e201fd37ce12eacb0cc50961b3fe9ee954d574c"
 }
