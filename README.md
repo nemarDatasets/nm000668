@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000668-blue)](https://doi.org/10.82901/nemar.nm000668)
+
 # Evaluating task-evoked neurovascular coupling using integrated OPM-MEG and fNIRS imaging
 
 This release contains raw OPM-MEG and continuous-wave fNIRS recordings made simultaneously while five healthy adults performed right-hand motor tasks. Head scans are not part of this copy.
